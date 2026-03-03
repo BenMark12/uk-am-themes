@@ -1,0 +1,309 @@
+{
+  "thesis": "The UK asset management industry faces a structural imperative to migrate from legacy, manual operations toward AI-driven, hyper-personalised digital engagement models, catalysed by an impending intergenerational wealth transfer of £5.5–7 trillion over the next three decades. With 45% of wealth firms still reliant on manual processes and only 57% feeling prepared for Millennial and Gen Z clients, the readiness gap represents both an existential risk for incumbents and a transformative opportunity for scaled platforms and technology vendors. Early movers embedding generative AI and automated workflows into advisory channels stand to unlock 10–15% operating efficiency gains across asset management functions, while capturing share of the £3.3 trillion UK liquid investable wealth market. The competitive landscape is bifurcating sharply: firms investing in mobile-first interfaces, agentic AI, and digital onboarding are pulling away, while those burdened by technical debt and cultural resistance face accelerating outflows and forced market exits.",
+  "lifecycle": {
+    "stage": "Emerging / Inflecting",
+    "agendaTime": "3–5+ years for digital transformation broadly; 12–24 months for AI-enabled client engagement specifically",
+    "catalyst": "The COVID-19 pandemic acted as the initial forced catalyst, permanently elevating client expectations for seamless remote digital experiences. Concurrently, the onset of the intergenerational wealth transfer — with trillions moving to digitally native cohorts — created a structural demand shift.",
+    "recentChange": "Over the last 12 months, commercial deployment of generative AI tools (e.g. Altruist's Hazel AI tax-planning module) triggered a competitive awakening. The FCA's Consumer Duty mandate forced abandonment of manual processes, while firms like Van Lanschot Kempen moved over 20 AI use cases into production. Capgemini characterises 2026 as the 'moment of truth' for enterprise AI, marking the transition from isolated pilots to embedded core operations."
+  },
+  "drivers": [
+    {
+      "name": "Intergenerational Wealth Transfer",
+      "impact": "An estimated £5.5 trillion in UK wealth is projected to pass down between 2018 and 2035. 81% of inheritors plan to switch wealth management firms within 1–2 years of receiving their inheritance, creating severe disruption risk for legacy incumbents. Millennials and Gen Z have already seen collective household wealth increase by $16 trillion over the past decade.",
+      "source": "RBC Capital Markets; Capgemini World Wealth Report 2025; Jefferies Research",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "AI-Driven Adviser Productivity",
+      "impact": "Early adopters project a 50% expansion in wealth division client base capacity over 3–5 years. AI agents are delivering 30%+ improvement in structured operational processes. Van Lanschot Kempen has 20+ AI use cases live, with its Private Banker AI Assistant saving advisers an average of 3 hours per week.",
+      "source": "TD Cowen Research; Capgemini Research Institute; Van Lanschot Kempen earnings call (Feb 2026)",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Regulatory Catalysts (FCA Consumer Duty & Targeted Support)",
+      "impact": "The UK faces an 'advice gap' of 9–12 million individuals holding £1.6 trillion in uninvested cash. The FCA's Advice Guidance Boundary Review introduces 'Targeted Support' rules, legalising scalable, data-driven digital nudges to capture this demographic without the prohibitive costs of full personal advice.",
+      "source": "Kepler Cheuvreux; FCA",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Digital-First Consumer Expectations",
+      "impact": "79% of global clients now expect fully digital, real-time engagement with wealth planners. 61% of high-net-worth individuals specifically demand digital-first, hyper-personalised experiences. Over 60% of retail customers use digital channels exclusively.",
+      "source": "JTC PLC; Capgemini Research Institute; Capgemini Banking Top Trends 2026",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Structural Growth in DC Pensions & Platform Migration",
+      "impact": "UK Defined Contribution pension assets are expected to nearly double to £1.5 trillion by 2034. The UK adviser platform market is projected to grow at 12% CAGR, expanding from roughly £800 billion at end-2025 to an estimated £1.45 trillion by 2030.",
+      "source": "Legal & General Group; IntegraFin (Fundscape data); Zeus Capital",
+      "trend": "Stable"
+    }
+  ],
+  "barriers": [
+    {
+      "name": "Legacy IT Systems & Technical Debt",
+      "cost": "Technology spending has grown at 8% CAGR over five years, yet 60–80% of tech budgets are consumed by legacy system maintenance, leaving only 20–40% for innovation. Pegasystems estimates the average global enterprise wastes ~$370 million annually from technical debt, with $134 million lost on prolonged legacy transformation projects.",
+      "affected": "Asset Managers (CIOs/CTOs), Wealth Platforms, Technology Vendors",
+      "trend": "Stable"
+    },
+    {
+      "name": "Stringent & Fragmented Regulatory Burdens",
+      "cost": "The EU's DORA (effective January 2025) mandates unprecedented operational resilience standards and costly ICT incident reporting. UK GDPR and the Data Act impose stringent personal data processing constraints. Lack of clear global AI regulation compounds friction — AI-generated false summaries can be penalised as market abuse under European frameworks.",
+      "affected": "Regulators (FCA, PRA), Asset Managers, Wealth Platforms, Consulting Firms",
+      "trend": "Growing"
+    },
+    {
+      "name": "Cybersecurity Threats & Data Privacy Risks",
+      "cost": "44% of organisations cite data security and privacy as the primary headwind slowing generative AI adoption (Bain & Company, December 2024). Attackers are increasingly leveraging AI to breach corporate defences, forcing heavy investment in zero-trust architectures and continuous automated red-teaming.",
+      "affected": "Asset Managers, Insurers & Pension Funds, Technology Vendors",
+      "trend": "Growing"
+    },
+    {
+      "name": "Cultural Resistance & Talent Capability Gap",
+      "cost": "42% of respondents cite 'lack of in-house expertise and resources' as the second-largest AI adoption obstacle; 39% cite quality and accuracy concerns. A UK study of 666 participants found heavy AI usage positively correlated with cognitive offloading (72%) and negatively correlated with critical thinking (-68%), leading investment committees to deliberately throttle AI rollout.",
+      "affected": "Asset Managers (Portfolio Managers, Analysts), Wealth Advisers, Consulting Firms",
+      "trend": "Stable"
+    }
+  ],
+  "stakeholders": {
+    "assetManagers": "Traditional asset managers face acute pressure from fee compression, rising operational costs, and structural migration toward lower-cost scalable models. IFAs are increasingly outsourcing investment management to on-platform Model Portfolio Services (MPS), creating disintermediation risk. Tatton Asset Management has built its growth strategy around on-platform MPS, capturing 12–14% of the UK on-platform DFM market with low-cost, risk-rated portfolios that integrate directly into IFA digital workflows. The burden of upgrading legacy technology to support seamless digital reporting and multi-platform integration is consuming significant capital across the sector.",
+    "wealthPlatforms": "Wealth platforms sit at the epicentre of the digital engagement revolution, acting as the primary consumer interface while trying to capture the intergenerational wealth transfer without proportionally scaling headcount. Quilter is targeting the 'advice gap' through its acquisition and rebranding of NuWealth as Quilter Invest, creating a digital incubator for lower-value clients, while investing in a multi-year Advice Transformation Programme across its 1,450 restricted financial planners. AJ Bell launched AJ Bell Touch, a fully proprietary mobile-first platform for advised clients, and is deploying GenAI to power a 'single customer view' dashboard with real-time sentiment analysis. IntegraFin (Transact) is focusing on premium adviser efficiency through straight-through processing and API integrations with third-party back-office systems.",
+    "insurersPensions": "Life insurers and pension providers are managing massive inflows driven by auto-enrolment and the structural shift from Defined Benefit to Defined Contribution schemes. Historically reliant on high customer inertia and generic annual statements, these firms now face demands for active digital engagement. Legal & General has implemented targeted proactive digital nudges, achieving a 60% increase in digital consolidation and a 30% increase in customers taking further action within guidance journeys. Just Group is undertaking a major multi-year transformation of its Retail technology platform and has rolled out digital coaching platforms like Me/Redefined to support engagement.",
+    "regulators": "The FCA is a primary catalyst through its Advice Guidance Boundary Review, proposing 'Targeted Support' rules to allow data-driven personalised nudges without crossing into regulated advice. Under Consumer Duty, the FCA is targeting poor platform resilience and has designated dominant third-party tech vendors as 'co-manufacturers' of financial products. The PRA and Bank of England are focused on cyber risk and operational resilience, enforcing SS1/21 rules requiring firms to map technology dependencies and test impact tolerances for severe disruption. The BoE has formed an AI and Data Ethics Governance Committee to oversee safe deployment of AI in financial markets.",
+    "techVendors": "Technology vendors are transitioning from hidden back-office utilities to strategic front-office differentiators. FNZ is the dominant technology partner for major UK platforms including Quilter, abrdn, and Nucleus, creating systemic concentration risk that the FCA is actively monitoring. AJ Bell signed a new 10-year core technology agreement with FNZ in September 2025. New entrants are leveraging AI to disrupt — US-based Altruist launched Hazel, an AI-powered tax-planning module, which triggered a sharp sell-off in UK wealth stocks by highlighting the capability gap among British incumbents. Iress and Moneyinfo announced a strategic partnership in October 2025 to combine Xplan software with Moneyinfo's white-labelled digital interface.",
+    "consulting": "Consultancies are benefiting heavily from the regulatory and technological friction impeding asset and wealth managers. Firms lack internal engineering capacity and threat intelligence to safely overhaul legacy systems, driving heavy utilisation of external consultancies for cyber defence and complex compliance frameworks. Consultants are specifically engaged to conduct data transformation programmes, manage complex platform migrations, and translate FCA Consumer Duty and PRA operational resilience mandates into actionable enterprise architecture overhauls. The commercial model is shifting from fragmented one-off projects toward long-term, recurring managed services contracts."
+  },
+  "competitive": {
+    "leaders": [
+      {
+        "name": "Hargreaves Lansdown",
+        "edge": "Holds over 40% of the UK D2C market with £172.7 billion AUA and roughly 2 million active clients. Taken private in 2024 to accelerate digital transformation; has since launched the UK's first multi-bank cash ISA and reduced share dealing fees from £11.95 to £6.95 to defend against low-cost fintechs. Platform recorded 121 million digital visits in H1 2024."
+      },
+      {
+        "name": "AJ Bell",
+        "edge": "Operates a highly successful dual-channel model with £103.3 billion AUA. Launched AJ Bell Touch in June 2025, the UK's first entirely app-based proposition for advised clients. Annual tech spend reached £49.9 million (+24% YoY) and signed a 10-year core technology deal with FNZ. Deploying GenAI for a 'single customer view' with real-time sentiment analysis."
+      },
+      {
+        "name": "Quilter",
+        "edge": "Largest advised platform in the UK by gross inflows, overseeing £141.2 billion in assets. Acquired NuWealth (rebranded as Quilter Invest) to create a digital incubator for lower-value clients. Gross sales per adviser reached £3.4 million (+10% YoY). Partnered with KKR in December 2025 to offer evergreen private equity strategies and joined 18 firms to launch the UK Retail Investment Campaign."
+      },
+      {
+        "name": "IntegraFin (Transact)",
+        "edge": "Positioned exclusively as a premium service for financial advisers, supporting £77.2 billion (later cited as £74.2 billion) in Funds under Direction on proprietary technology. Focuses entirely on straight-through processing and robust API integrations with third-party back-office systems and its own Curo software, making adviser retention exceptionally sticky."
+      }
+    ],
+    "laggards": [
+      {
+        "name": "Aegon (UK Platform)",
+        "reason": "Announced a full exit from its UK business, encompassing an adviser platform and workplace pension platform holding £123 billion AUA. The adviser platform suffered persistent outflows in recent years, demonstrating the severe penalties for falling behind on digital service and pricing in a market dominated by Quilter and AJ Bell."
+      },
+      {
+        "name": "Brooks Macdonald",
+        "reason": "Struggling to maintain momentum in its higher-margin Bespoke Portfolio Service (BPS), suffering continued net outflows. Has been slower than peers like Tatton Asset Management to capture streamlined, digitally integrated on-platform flows, leaving revenue growth prospects challenged."
+      }
+    ],
+    "whiteSpace": "The 'Targeted Support' opportunity remains largely unoccupied: 9–12 million UK individuals hold £1.6 trillion in uninvested cash, and no major UK bank or wealth manager has launched a dominant, scaled solution for this segment under the FCA's forthcoming rules. The UK market also lacks a fully integrated, AI-powered tool for automatic ingestion of disparate client financial documents to generate instant personalised tax planning strategies — a gap starkly highlighted by US fintech Altruist's launch of its Hazel platform, which triggered sell-offs in UK wealth stocks.",
+    "deals": "NatWest acquires Evelyn Partners (£2.7 billion, Feb 2026); Nuveen acquires Schroders (£9.9 billion, Feb 2026); Permira-led consortium acquires JTC Plc (£2.3 billion, Aug 2025); Quilter Cheviot partners with KKR for evergreen private equity strategy (Dec 2025); Allica Bank acquires Kriya Finance (undisclosed, Oct 2025); Fintel IQ acquires VouchedFor (£17.5 million — £7.5m cash + £10m contingent, Nov 2023); AJ Bell signs 10-year core technology agreement with FNZ (Sep 2025); Iress and Moneyinfo strategic partnership (Oct 2025); Hargreaves Lansdown taken private by Abu Dhabi Investment Authority-led consortium (Aug 2024)"
+  },
+  "timeframe": {
+    "nearTerm": "The FCA's 'Targeted Support' rules are expected to dominate the 2026 regulatory agenda, with first firm authorisations and product rollouts anticipated by H1 2026. NatWest plans to provide 25,000 customers with access to its agentic financial assistant 'Cora' by end of Q1 2026. Rathbones is consolidating its client lifecycle and relationship management onto a unified Salesforce/Xplan platform, targeted for completion by Q3 2026. The EU's AI Act begins applying to high-risk AI systems in August 2026, forcing wealth managers operating cross-border to solidify data governance frameworks. Bernstein projects 2026 as the inflection point where AI moves from experimental pilots to production-scale execution.",
+    "mediumTerm": "Between 2027 and 2029, foundational technologies deployed in 2026 are expected to drive measurable operating leverage. TD Cowen forecasts ~50% of enterprises globally will implement agentic AI by 2027, with these systems accounting for roughly one-third of all AI-driven value creation by 2028. 92% of surveyed asset and wealth managers expect to have six or more generative AI use cases in production within two years. St. James's Place has designated 2027 as the start of its 'Amplify' strategy phase targeting high-net-worth market share. New regulatory proposals will require master trusts to demonstrate a pathway to £25 billion AUM by 2030, triggering a wave of platform integrations and M&A.",
+    "longTerm": "By 2030 and beyond, the end-state is a highly consolidated landscape defined by hyper-personalised digital ecosystems and total obsolescence of manual back-office tasks. Northern Trust projects that manual asset servicing processes will become entirely obsolete by 2030, replaced by continuous automated digital workflows. The true material financial benefit of capturing the 'advice gap' via Targeted Support will likely only be realised over a 10-year horizon as lower-value retail clients are nurtured into full advisory relationships. An estimated £7 trillion of UK wealth will pass to younger, digitally native demographics over the next three decades, sustaining the structural shift. Technology forecasters predict the first viable AGI iterations may emerge by 2030, fundamentally reshaping automated portfolio management and client advisory."
+  },
+  "news": [
+    {
+      "date": "Feb 2026",
+      "headline": "UK Treasury advances DIGIT tokenised sovereign debt pilot to implementation phase",
+      "sourceType": "Broker Research (HSBC Global Investment Research)",
+      "significance": "Marks a critical step in modernising UK capital markets by establishing foundational blockchain infrastructure and risk-free reference rates for a fully tokenised digital asset ecosystem."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "NatWest Group agrees to acquire Evelyn Partners for £2.7 billion",
+      "sourceType": "Earnings Call / Deal Announcement",
+      "significance": "Instantly scales NatWest's private banking and wealth management operations to 20% of group capital while integrating the BestInvest digital D2C platform."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Nuveen agrees to acquire Schroders Plc for £9.9 billion",
+      "sourceType": "M&A Announcement / Regulatory Filing",
+      "significance": "Creates a globally scaled £1.8 trillion AUM combined business at a 30% premium to pre-offer share price, enhancing digital reach across public and private markets."
+    },
+    {
+      "date": "Dec 2025",
+      "headline": "Quilter joins 18 major finance firms to launch UK Retail Investment Campaign",
+      "sourceType": "Press Release",
+      "significance": "Supported by the FCA and HM Treasury, this multi-year campaign directly addresses the 'advice gap' by aiming to shift UK consumer behaviour from cash savings toward digital-first retail wealth accumulation."
+    },
+    {
+      "date": "Nov 2025",
+      "headline": "Hargreaves Lansdown integrates TradingView's Advanced Charts into its platform",
+      "sourceType": "Press Release",
+      "significance": "Enhances digital client engagement by offering two million retail investors professional-grade visual analysis tools directly within their accounts."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "Iress and Moneyinfo announce strategic partnership for adviser-client digital experience",
+      "sourceType": "Press Release",
+      "significance": "Combines Iress's Xplan software scale with Moneyinfo's white-labelled digital interface to create seamless automated client onboarding and hyper-personalised engagement journeys."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "AJ Bell signs new 10-year core technology agreement with FNZ",
+      "sourceType": "News Announcement",
+      "significance": "Solidifies foundational IT infrastructure powering AJ Bell's dual-channel platform, ensuring operational scalability and digital innovation for the next decade."
+    },
+    {
+      "date": "Aug 2025",
+      "headline": "Permira-led consortium agrees to acquire JTC Plc for £2.3 billion",
+      "sourceType": "M&A Announcement",
+      "significance": "Highlights aggressive private equity interest in UK wealth services and trust administration as firms seek capital to scale digital and global operations."
+    },
+    {
+      "date": "Jun 2025",
+      "headline": "AJ Bell launches 'AJ Bell Touch', proprietary mobile-first platform for advised clients",
+      "sourceType": "News Announcement",
+      "significance": "Introduces the UK's first entirely app-based customer experience for advised clients, streamlining digital onboarding to help advisers service lower-balance demographics economically."
+    },
+    {
+      "date": "May 2025",
+      "headline": "Amundi and AJ Bell widen partnership with deployment of ALTO platform",
+      "sourceType": "Press Release",
+      "significance": "Upgrades AJ Bell's backend efficiency by combining automated data management and dealing services for improved portfolio construction."
+    },
+    {
+      "date": "Dec 2025",
+      "headline": "Quilter Cheviot and KKR launch evergreen private equity strategy for UK wealth clients",
+      "sourceType": "Press Release",
+      "significance": "Expands alternative asset options available on Quilter's platform, reflecting growing demand for private market access through digital wealth channels."
+    }
+  ],
+  "dataPoints": [
+    {
+      "metric": "Total addressable UK platform market",
+      "value": "~£3 trillion",
+      "source": "AJ Bell",
+      "date": "May 2025"
+    },
+    {
+      "metric": "UK financial advisers using on-platform MPS",
+      "value": "50–55%",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Uninvested UK retail cash ('Advice Gap')",
+      "value": "£1.6 trillion (9–12 million people)",
+      "source": "Kepler Cheuvreux",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "HNW clients demanding digital-first experiences",
+      "value": "61%",
+      "source": "Capgemini Research Institute",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "Retail customers using digital channels exclusively",
+      "value": ">60%",
+      "source": "Capgemini Research Institute",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "AJ Bell annual tech spend for platform capabilities",
+      "value": "£49.9 million (+24% YoY)",
+      "source": "AJ Bell",
+      "date": "Dec 2024"
+    },
+    {
+      "metric": "Quilter gross sales per adviser (productivity metric)",
+      "value": "£3.4 million (+10% YoY)",
+      "source": "Quilter",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "Cost of digital AI agents vs. human support agents",
+      "value": "~33% (one-third the cost)",
+      "source": "HSBC Global Investment Research",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "Hargreaves Lansdown half-year digital platform visits",
+      "value": "121 million",
+      "source": "Hargreaves Lansdown",
+      "date": "Feb 2024"
+    },
+    {
+      "metric": "UK intergenerational wealth transfer (2018–2035)",
+      "value": "£5.5 trillion",
+      "source": "RBC Capital Markets",
+      "date": "Sep 2022"
+    },
+    {
+      "metric": "Inheritors planning to switch wealth management firm",
+      "value": "81% within 1–2 years",
+      "source": "Capgemini World Wealth Report 2025",
+      "date": "Jun 2025"
+    },
+    {
+      "metric": "UK DC pension assets projected by 2034",
+      "value": "£1.5 trillion (nearly doubling)",
+      "source": "Legal & General Group",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "UK adviser platform market projected by 2030",
+      "value": "~£1.45 trillion (12% CAGR from ~£800bn)",
+      "source": "IntegraFin / Fundscape",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Legacy system share of tech budgets",
+      "value": "60–80%",
+      "source": "Bernstein Research",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Average enterprise annual cost of technical debt",
+      "value": "~$370 million",
+      "source": "Pegasystems",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "Data security cited as primary AI adoption headwind",
+      "value": "44% of organisations",
+      "source": "Bain & Company (via Bernstein Research)",
+      "date": "Dec 2024"
+    },
+    {
+      "metric": "Early adopter projected client base capacity expansion",
+      "value": "50% over 3–5 years",
+      "source": "TD Cowen Research",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Global clients expecting fully digital wealth engagement",
+      "value": "79%",
+      "source": "JTC PLC",
+      "date": "Feb 2026"
+    }
+  ],
+  "consulting": {
+    "gaps": "Traditional UK asset managers are constrained by heavy technical debt, with 60–80% of technology budgets consumed by legacy system maintenance. Client data frequently sits in disjointed silos, making it exceptionally difficult to integrate proprietary data with modern generative AI models. Firms severely lack dedicated organisational AI readiness, including formalised change management teams needed to redesign investment workflows, establish performance KPIs, and build 'human-in-the-loop' playbooks. The rapid proliferation of digital touchpoints has also expanded the risk perimeter, leaving significant capability gaps in cybersecurity and data protection frameworks.",
+    "propositions": [
+      "AI Strategy & Change Management — establishing governance frameworks, redefining organisational roles, and aligning CIOs, compliance teams, and investment heads for scalable AI implementation",
+      "Digital Core Modernisation & Cloud Migration — migrating legacy on-premises systems and siloed data architectures to unified cloud environments to support advanced AI applications",
+      "Regulatory & Compliance Architecture — translating FCA Consumer Duty, Targeted Support rules, and PRA operational resilience mandates into actionable digital workflows with automated monitoring",
+      "Digital Customer Experience (CX) Design — building hyper-personalised client portals, automated onboarding journeys, and mobile-first advisory interfaces",
+      "Cybersecurity & Data Protection Transformation — constructing zero-trust architectures, automated red-teaming, and identity access management frameworks for expanded digital attack surfaces"
+    ],
+    "segments": [
+      "Technology",
+      "Change Management",
+      "Strategy",
+      "Risk & Compliance",
+      "Operations"
+    ],
+    "feePool": "The commercial model is shifting fundamentally from fragmented one-off projects toward long-term recurring engagements. Enterprises are increasingly outsourcing complex digital operations via multi-year managed services contracts for infrastructure support and identity access management. AI-related engagements are migrating from early proof-of-concept pilots (~$1 million per project) into massive scaled deployments. Buyers are increasingly demanding outcome-based pricing models where consultants are evaluated on value realisation and strategic alignment rather than hourly billing.",
+    "talent": "The most sought-after profiles are hybrid human-AI professionals who combine deep financial domain expertise with technical AI fluency — 55% of banks expect hybrid human-AI roles to increase. Data engineers and architects capable of building predictive analytics pipelines, restructuring legacy data, and deploying machine learning models are critical. Organisational change managers skilled in fostering digital adoption and mitigating 'cognitive offloading' risks among investment professionals are highly prized. Traditional consulting models built on large pyramids of junior analysts executing manual research are giving way to leaner, technology-augmented teams."
+  }
+}

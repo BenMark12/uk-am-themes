@@ -1,0 +1,81 @@
+// bundle.js — Run from your uk-am-themes root folder:
+//   node bundle.js
+//
+// Outputs: dashboard-bundle.html (single self-contained file)
+
+const fs = require('fs');
+const path = require('path');
+
+// 1. Read the dashboard HTML
+let html = fs.readFileSync('dashboard.html', 'utf8');
+
+// 2. Read themes.json
+const themes = fs.readFileSync(path.join('data', 'themes.json'), 'utf8');
+
+// 3. Read all detail JSON files
+const detailDir = path.join('data', 'detail');
+const detailFiles = fs.readdirSync(detailDir).filter(f => f.endsWith('.json'));
+const detailData = {};
+
+for (const file of detailFiles) {
+  const id = path.basename(file, '.json');
+  const content = fs.readFileSync(path.join(detailDir, file), 'utf8');
+  detailData[id] = JSON.parse(content);
+  console.log(`  Bundled detail/${file} (${(content.length / 1024).toFixed(1)} KB)`);
+}
+
+console.log(`\nTotal: ${detailFiles.length} detail files bundled`);
+
+// 4. Build the inline data block
+const inlineScript = `
+<script>
+// ── Bundled data (generated ${new Date().toISOString().split('T')[0]}) ──
+window.__BUNDLED_THEMES__ = ${themes.trim()};
+window.__BUNDLED_DETAILS__ = ${JSON.stringify(detailData)};
+</script>`;
+
+// 5. Inject just before the closing </head> tag
+html = html.replace('</head>', inlineScript + '\n</head>');
+
+// 6. Replace the loadData function to use bundled data
+const oldLoadData = `async function loadData(){
+  try{
+    const r=await fetch("data/themes.json");
+    if(r.ok){
+      const themes=await r.json();
+      DATA.themes=themes.map((t,i)=>({...t,color:PALETTE[i%PALETTE.length]}));
+    }
+  }catch(e){}
+  render();
+  preloadAllDetails();
+}`;
+
+const newLoadData = `async function loadData(){
+  // Use bundled data if available, otherwise fetch from files
+  if(window.__BUNDLED_THEMES__){
+    DATA.themes=window.__BUNDLED_THEMES__.map((t,i)=>({...t,color:PALETTE[i%PALETTE.length]}));
+  }else{
+    try{
+      const r=await fetch("data/themes.json");
+      if(r.ok){
+        const themes=await r.json();
+        DATA.themes=themes.map((t,i)=>({...t,color:PALETTE[i%PALETTE.length]}));
+      }
+    }catch(e){}
+  }
+  if(window.__BUNDLED_DETAILS__){
+    Object.entries(window.__BUNDLED_DETAILS__).forEach(([k,v])=>{DATA.detailData[k]=v});
+  }
+  render();
+  if(!window.__BUNDLED_DETAILS__) preloadAllDetails();
+}`;
+
+html = html.replace(oldLoadData, newLoadData);
+
+// 7. Write output
+const outPath = 'dashboard-bundle.html';
+fs.writeFileSync(outPath, html, 'utf8');
+
+const sizeKB = (Buffer.byteLength(html, 'utf8') / 1024).toFixed(0);
+console.log(`\n✅ Created ${outPath} (${sizeKB} KB)`);
+console.log('   Upload this single file to SharePoint and embed it.');

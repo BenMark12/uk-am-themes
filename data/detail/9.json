@@ -1,0 +1,307 @@
+{
+  "thesis": "The UK asset management industry is undergoing a structural wave of scale-driven consolidation, compelled by severe fee compression, the relentless shift toward passive investing, and the urgent need for expanded distribution and private market capabilities. Nuveen's £9.9 billion acquisition of Schroders serves as a definitive catalyst for this 'partner or perish' era, effectively raising the critical mass threshold for global leadership to over $2.2 trillion in assets under management. This accelerated M&A activity targets a massive opportunity within a highly fragmented domestic landscape, where the UK investable wealth and savings sector currently holds approximately £6.5 trillion in addressable assets. With regulatory reforms aiming to unlock over £50 billion from domestic pension consolidations, this wave generates massive demand for strategic post-merger integration (PMI) to capture scale benefits and mitigate the severe operational risks inherent to human capital combinations.",
+  "lifecycle": {
+    "stage": "Maturing (M&A consolidation) / Inflecting (PMI execution)",
+    "agendaTime": "3–5 years",
+    "catalyst": "Strategic need to enhance domestic market presence, scale service offerings, and capture broader client demographics drove early landmark 2022 transactions — RBC's $2.06 billion acquisition of Brewin Dolphin and Aviva's $514 million acquisition of Succession Group Ltd.",
+    "recentChange": "Pace accelerated sharply over the last 12 months, shifting from isolated mega-deals to aggressive high-velocity roll-up strategies by serial acquirers. Q4 2024 saw clustering of boutique acquisitions by Perspective Financial Group (multiple simultaneous buyouts in Oct/Nov 2024). Influx of private institutional capital accelerated mid-market consolidation — Oaktree Capital acquired Close Asset Management ($220.6M), Brooks MacDonald acquired LIFT-Financial Group ($58.8M). The Nuveen-Schroders mega-deal (£9.9bn, Feb 2026) crystallised the 'partner or perish' dynamic and raised the competitive threshold to $2.2 trillion AUM."
+  },
+  "drivers": [
+    {
+      "name": "Scale Imperative and Fixed Cost Absorption",
+      "impact": "Critical mass threshold for global top-ten status has risen to approximately $2.2 trillion AUM. Nuveen-Schroders creates a combined $2.5 trillion entity specifically to absorb rising fixed costs and fund necessary investments in data and artificial intelligence.",
+      "source": "Kepler Cheuvreux; Nuveen-Schroders Merger Documentation (Feb 2026)",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Severe Fee Compression and Passive Fund Adoption",
+      "impact": "Passive investment funds grew from roughly 4% of global AUM two decades ago to capturing 51% market share in 2024, creating structural and ongoing fee pressure as severe headwinds for traditional active equity managers.",
+      "source": "RBC Capital Markets Research (Jun 2025)",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Strategic Push into Private Markets and Alternatives",
+      "impact": "Managers are aggressively acquiring alternatives capabilities — Nuveen-Schroders merger unites Nuveen's $316bn private markets with Schroders Capital's $98bn, forging a $414bn alternatives franchise to meet institutional demand.",
+      "source": "Nuveen-Schroders Offer Document; Schroders-Apollo Partnership Press Release (Feb 2026)",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Geographic Diversification and Distribution Synergies",
+      "impact": "Cross-border M&A instantly captures diversified regional footprints — Nuveen's heavy 57% Americas concentration combined with Schroders' 31% EMEA and 12% APAC presence creates a globally balanced distribution platform matching the global industry mix.",
+      "source": "Deutsche Bank Research (Feb 2026)",
+      "trend": "Stable"
+    },
+    {
+      "name": "Wealth Channel Growth and Retail Policy Support",
+      "impact": "UK investable assets (excluding pensions) projected to grow 3.8% CAGR 2024–2034, potentially 4.2% with active policy support. UK government 'Leeds Reforms' (April 2026) specifically designed to revitalise retail investing and direct savings into long-term products.",
+      "source": "Kepler Cheuvreux (Dec 2025)",
+      "trend": "Accelerating"
+    }
+  ],
+  "barriers": [
+    {
+      "name": "Cultural Misalignment and Integration Clashes",
+      "cost": "70% of executives (Deloitte) cite incompatible corporate cultures as a major integration issue; 63% of failed mergers traced back to overlooked operational or cultural due diligence gaps (EY). Asset management combinations increasingly attempt to merge distinct compensation models and investment philosophies, making cultural integration more severe.",
+      "affected": "Asset Managers (especially traditional managers acquiring alternative boutiques), Consulting Firms",
+      "trend": "Growing"
+    },
+    {
+      "name": "Human Capital Risk and Key Adviser Attrition",
+      "cost": "Industry benchmarking shows regretted adviser attrition should remain below 5% to preserve deal value, yet nearly 20% of consolidating firms currently report attrition levels well above this threshold — driven by poorly communicated propositions, adviser fears of autonomy loss, and post-merger pricing alignment tensions.",
+      "affected": "Wealth Platforms & Advisers, Asset Managers",
+      "trend": "Growing"
+    },
+    {
+      "name": "Legacy Technology Debt and Execution Costs",
+      "cost": "Rathbones reported £39.9 million in integration costs (2025) and £75.5 million (2024) absorbing Investec Wealth & Investment — £115.4 million total. Firms with dedicated integration resources are 3x more likely to hit financial targets (92% success rate) versus under-resourced peers (32%).",
+      "affected": "Asset Managers, Technology Vendors & System Integrators",
+      "trend": "Stable"
+    },
+    {
+      "name": "Regulatory Scrutiny and Consumer Duty Enforcement",
+      "cost": "FCA actively scrutinising how firms consolidate, warning that insufficient investment in governance and risk management during mergers weakens operational resilience and creates poor consumer outcomes. FCA has begun designating dominant technology vendors such as FNZ as 'co-manufacturers' of financial products, signalling future platform consolidation will face intense systemic risk scrutiny.",
+      "affected": "Regulators (FCA, PRA), Asset Managers, Wealth Platforms",
+      "trend": "Growing"
+    }
+  ],
+  "stakeholders": {
+    "assetManagers": "The sector is stratifying rapidly, with a widening gulf between mega-scaled global players and sub-scale traditional active managers. The scale threshold for global leadership has risen to $2.2 trillion, leaving mid-sized managers in a toxic squeeze of relentless fee compression, structural outflows toward passive vehicles, and escalating fixed costs for regulatory compliance and technology. Mega-deals (Nuveen-Schroders) are designed to instantly capture diversified asset class mixes, uniting public markets with high-margin private assets. Smaller boutiques are increasingly submitting to acquisition by larger entities, as seen when Liontrust acquired Majedie. Named: Schroders, Nuveen, Liontrust, Jupiter Fund Management, Aberdeen.",
+    "wealthPlatforms": "The UK wealth and IFA sector is experiencing unprecedented structural consolidation driven heavily by an influx of external capital. Since 2020, the number of firms authorised to provide retail advice has contracted by 11.3%, with the most aggressive acquirers executing between 60 and 100 deals in a 4–5 year window. Pain points: 18-month integration cycles to unify legacy systems and data, orphaned asset resolution, and 20% adviser attrition rates. NatWest's £2.7bn acquisition of Evelyn Partners instantly created the UK's #1 private bank and wealth manager with £127bn AUMA. Named: NatWest Group, Evelyn Partners, Quilter, Tatton Asset Management, Brooks MacDonald.",
+    "insurersPensions": "UK pension and insurance consolidation is government-backed, with the Mansion House Accord requiring major DC providers to allocate a minimum of 10% to private assets by 2030. Smaller LGPS and DC schemes lack the scale and governance budgets to access high-yielding private market assets or negotiate favourable fee terms. Master trusts are highly active acquirers — Smart Pension targeting £9bn AUM by end-2025. Large insurers building out internal private market capabilities to service the booming £47bn bulk purchase annuity (BPA) market. Named: Smart Pension, M&G, Legal & General, Just Group, Aviva.",
+    "regulators": "UK regulators are actively steering the consolidation wave to ensure it aligns with economic growth mandates without compromising operational resilience or consumer protection. The FCA is increasingly concerned by poorly executed wealth management integrations and systemic concentration risk from dominant third-party technology providers. Multi-firm MPS reviews under Consumer Duty force firms to mathematically prove price-and-value outcomes. FNZ designated as 'co-manufacturer' of financial products, signalling intense future scrutiny of systemic risk in platform consolidation. Named: FCA, PRA, HM Treasury.",
+    "techVendors": "Technology vendors provide the critical operational backbone enabling acquiring firms to realise scale economics promised to shareholders. M&A creates massive technical debt, leaving newly combined firms with 'spaghetti' architectures, siloed data, and duplicative legacy systems. Global asset managers have seen regulatory compliance costs double over the past decade due to unmanaged data fragmentation. Vendors pursuing their own consolidation and strategic partnerships to offer unified front-to-back platforms — FactSet partnered with Arcesium to unite middle and back-office accounting workflows. Named: FNZ, FactSet, Arcesium, SS&C, GBST.",
+    "consulting": "Consulting firms serve as vital integration engines — 68% of CFOs rely on external advisors to manage complex one-time initiatives like PMI and regulatory compliance. The sheer velocity of PE-backed wealth roll-ups has outstripped internal change management capabilities, causing nearly 20% of consolidators to pause acquisition pipelines due to integration failures. Advisory firms are heavily monetising this capability gap through PMI services, TOM design, and data rationalisation programs. Accenture recently acquired UK-based AI consultancy Decho to scale data transformation offerings for asset managers. Named: Alpha Financial Markets Consulting, FoxRed Insight, Solve Partners, Sionic, Accenture."
+  },
+  "competitive": {
+    "leaders": [
+      {
+        "name": "Nuveen / Schroders",
+        "edge": "£9.9bn ($13.4bn) acquisition creates a $2.5 trillion global manager, ending 200 years of Schroders family ownership. Distinctive because the combination perfectly balances Nuveen's 57% Americas AUM with Schroders' 31% EMEA and 12% APAC presence, and unites $316bn and $98bn alternatives franchises into a $414bn private markets platform."
+      },
+      {
+        "name": "NatWest Group / Evelyn Partners",
+        "edge": "£2.7bn acquisition creates the UK's #1 private bank and wealth manager with £127bn AUMA. Acquires 270 financial planners, 325 investment managers, and Bestinvest D2C platform, filling a critical mass-affluent service gap in NatWest's franchise and transforming UK wealth management landscape."
+      },
+      {
+        "name": "JTC Plc / Permira & CPPIB",
+        "edge": "£2.3bn ($3.1bn) PE buyout validates premium valuations for scaled platform administration businesses. Permira and Canada Pension Plan Investment Board acquire JTC's global private client capabilities to leverage accelerated buy-and-build consolidation in the wealth and corporate services sector."
+      }
+    ],
+    "laggards": [
+      {
+        "name": "Ninety One",
+        "reason": "Heavily exposed to the most structurally challenged market segment as a traditional active manager lacking notable passive or alternative offerings. Faces an outlook of anaemic organic flow, sluggish revenue growth, and continuing operating cost pressure with no credible pathway to the $2.2 trillion threshold."
+      },
+      {
+        "name": "Liontrust Asset Management",
+        "reason": "Vulnerable due to cyclically weak retail flows, underwhelming investment performance (only 25% of 15 largest funds — representing 62% of AUM — outperformed benchmarks over 1- and 3-year horizons), and elevated dividend risk."
+      },
+      {
+        "name": "Ashmore",
+        "reason": "Structurally at-risk due to heavy reliance on traditional active emerging market strategies, with a challenging organic flow outlook and a valuation that remains overly bullish relative to its structural headwinds."
+      }
+    ],
+    "whiteSpace": "DC Pension Private Market Access — massive structural gap in providing daily-liquidity or semi-liquid private market assets to UK DC pension schemes. Following the Mansion House Compact, pension funds need to increase unlisted equity and infrastructure allocations, yet few managers possess the required Long-Term Asset Fund (LTAF) structures. AI-Powered Tax and Financial Planning — US fintechs (Altruist 'Hazel') highlight a critical gap in European wealth managers lacking native AI platforms for real-time tax optimisation, threatening to commoditise expensive human advisory fees. The 'Advice Gap' — an estimated 9–12 million UK people hold significant investable cash but receive no financial advice, representing a massive white space for vertically integrated retail banks and scaled D2C platforms.",
+    "deals": "Nuveen/TIAA acquires Schroders: $13.4bn (£9.9bn), Feb 12, 2026. NatWest acquires Evelyn Partners: £2.7bn, Feb 9, 2026. Schroders-Apollo strategic partnership for hybrid public/private credit products: Feb 9, 2026. EQT acquires Coller Capital: £2.8bn, Jan 22, 2026. Janus Henderson taken private by Trian Fund Management-led group: £4.5bn, Oct 27, 2025. Permira & CPPIB acquire JTC Plc: £2.3bn, Aug 29, 2025. Pension Insurance Corporation / Athora UK consolidation: £5.7bn, Jun 27, 2025. Pollen Street Capital takes Mattioli Woods private: £418.4M, Mar 2024. Oaktree Capital acquires Close Asset Management: $220.6M, late 2024. Brooks MacDonald acquires LIFT-Financial Group: $58.8M, late 2024."
+  },
+  "timeframe": {
+    "nearTerm": "Nuveen-Schroders combination targets Q4 2026 completion subject to regulatory and antitrust approvals. NatWest-Evelyn Partners close targeted summer 2026. Janus Henderson take-private scheduled for mid-2026 completion. UK government 'Leeds Reforms' (Financial Services Growth and Competitiveness Strategy) implementing April 2026 to revitalise retail investing. AIM Business Relief cut to 50% from April 2026, expected to trigger near-term wealth planning capital rotation toward unquoted BR solutions.",
+    "mediumTerm": "Post-deal integration phase: Schroders-Nuveen will utilise 12–18 months post-Q4 2026 close to assess collaboration and integration opportunities across the combined group, aligning incentive structures and executing synergies. Schroders' ongoing transformation programme targets adjusted cost-to-income ratio below 70% by end of 2027. Basel 3.1 standards take effect January 1, 2027 (3-year transitional period to full implementation by January 1, 2030), fundamentally altering risk-weighted asset calculations and capital planning for vertically integrated banking and wealth groups. Pensions brought into UK Inheritance Tax scope from April 6, 2027, compelling wealth managers to rapidly deploy new advisory propositions.",
+    "longTerm": "UK government Pension Schemes Bill requires all multi-employer DC schemes and local government schemes to consolidate into 'megafunds' with a minimum of £25 billion in assets by 2030. Mansion House reforms push DC plans to commit at least 10% of default funds to private markets, with a minimum 50% bias toward UK assets. The traditional active asset management industry will see significantly reduced participation, with capital heavily concentrated in lower-cost passive strategies and high-yielding alternatives. Market will barbell into two surviving archetypes: highly specialised niche private market boutiques, and globally scaled public-to-private mega-managers each controlling $2 trillion+ in assets."
+  },
+  "news": [
+    {
+      "date": "Feb 2026",
+      "headline": "Nuveen's recommended cash acquisition of Schroders plc announced at £9.9 billion (17x P/E), ending 200 years of family ownership",
+      "sourceType": "Press Release / Offer Document",
+      "significance": "Definitive 'partner or perish' signal — raises critical mass threshold for global asset management leadership to $2.2 trillion AUM and creates a $2.5 trillion public-to-private mega-manager."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "NatWest Group agrees £2.7 billion acquisition of Evelyn Partners, creating UK's #1 private bank and wealth manager with £127bn AUMA",
+      "sourceType": "Earnings Call / Press Release",
+      "significance": "Banks entering vertically integrated wealth management at scale, accelerating structural consolidation of the UK advice sector and filling the mass-affluent service gap."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Schroders and Apollo announce multi-channel partnership to deliver next-generation hybrid public/private credit products for UK wealth and DC pension markets",
+      "sourceType": "Press Release",
+      "significance": "Signals that strategic partnerships are emerging alongside pure M&A as a route to alternatives capability and private market access — without the integration complexity of a full merger."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Rathbones Group completes Investec Wealth & Investment integration with £76m annualised synergy run-rate, surpassing original £60m target",
+      "sourceType": "Press Release / Preliminary Results",
+      "significance": "First major UK wealth PMI benchmark: £115.4m total integration cost over two years yielding £76m annualised synergies — validates the financial logic of mid-market wealth consolidation."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "EQT agrees to acquire Coller Capital for £2.8 billion to build a dedicated private equity secondaries business",
+      "sourceType": "Press Release",
+      "significance": "Private equity expanding into alternative asset management consolidation, illustrating PE-backed scale-building beyond traditional wealth M&A into alternative capital strategies."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "HSBC completes sale of HSBC Life (UK) to specialist consolidator Chesnara plc",
+      "sourceType": "Earnings Call / Press Release",
+      "significance": "Illustrates ongoing structural divestment of non-core insurance and wealth assets by major universal banks to specialised, scaled roll-up vehicles."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "Janus Henderson Group taken private by Trian Fund Management-led group in £4.5 billion deal",
+      "sourceType": "M&A Screener / Press Release",
+      "significance": "PE/activist investors restructuring a major active manager away from public market pressures — signals private equity's growing conviction in asset management transformation value."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "M&G formally joins 'Sterling 20' partnership, committing to 10% DC default fund allocation to private markets by 2030",
+      "sourceType": "Press Release",
+      "significance": "Operationalises the Mansion House Accord, creating structural demand for scaled private asset management platforms able to service newly consolidated DC pension megafunds."
+    },
+    {
+      "date": "Aug 2025",
+      "headline": "Permira and CPPIB agree to acquire JTC Plc for £2.3 billion to leverage its global private client capabilities",
+      "sourceType": "M&A Screener",
+      "significance": "Validates premium PE valuations for scaled platform administration businesses and signals infrastructure-level asset management consolidation as the next M&A frontier."
+    },
+    {
+      "date": "Jun 2025",
+      "headline": "SEI Investments research reveals 77% of UK wealth managers plan acquisitions but 20% have paused for integration issues; only 32% of under-resourced acquirers hit synergy targets",
+      "sourceType": "Press Release",
+      "significance": "Quantifies the PMI friction paradox — massive acquisition intent co-exists with widespread integration failures, confirming PMI capability as a critical differentiated capability."
+    },
+    {
+      "date": "Mar 2025",
+      "headline": "Foresight Group acquires trade and assets of WHEB Asset Management to capture SDR-compliant ESG fund capabilities",
+      "sourceType": "Annual Report",
+      "significance": "Demonstrates acquisitions driven by regulatory-compliant label capture under the UK SDR framework — a distinct M&A rationale alongside pure scale plays."
+    }
+  ],
+  "dataPoints": [
+    {
+      "metric": "UK Total Investable Assets (Wealth & Savings)",
+      "value": "~£6.5 trillion",
+      "source": "Kepler Cheuvreux",
+      "date": "Dec 2024"
+    },
+    {
+      "metric": "UK Savings Projected Growth Rate",
+      "value": "3.8% CAGR (2024–2034)",
+      "source": "Kepler Cheuvreux",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "Nuveen-Schroders Deal Value",
+      "value": "£9.9 billion (17x P/E multiple)",
+      "source": "Nuveen Offer Document",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Nuveen-Schroders Combined AUM",
+      "value": "~$2.5 trillion",
+      "source": "Nuveen Offer Document / Deutsche Bank Research",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Nuveen-Schroders Combined Alternatives AUM",
+      "value": "$414 billion ($316bn Nuveen + $98bn Schroders Capital)",
+      "source": "Nuveen Offer Document",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Schroders Target Cost Savings",
+      "value": "£150 million annualised by 2027",
+      "source": "Schroders Annual Results 2025",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Post-Merger PMI Retention Arrangements (Schroders-Nuveen)",
+      "value": "£175 million",
+      "source": "Nuveen Offer Document",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "NatWest-Evelyn Partners Deal Value",
+      "value": "£2.7 billion; combined AUMA £127bn",
+      "source": "NatWest Earnings Call (Feb 2026)",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Passive Fund Global AUM Market Share",
+      "value": "51% (up from ~4% two decades ago)",
+      "source": "RBC Capital Markets Research",
+      "date": "Jun 2025"
+    },
+    {
+      "metric": "Rathbones Total Integration Costs (Investec W&I)",
+      "value": "£115.4 million (£75.5m 2024 + £39.9m 2025)",
+      "source": "Rathbones Preliminary Results 2025",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Rathbones Annualised Synergy Run-Rate",
+      "value": "£76 million (vs £60m original target)",
+      "source": "Rathbones Preliminary Results 2025",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "UK Retail Advice Firm Contraction (since 2020)",
+      "value": "-11.3%",
+      "source": "SEI Investments Research",
+      "date": "Jun 2025"
+    },
+    {
+      "metric": "UK Wealth Managers Planning Acquisitions",
+      "value": "77% intend to acquire",
+      "source": "SEI Investments Research",
+      "date": "Jun 2025"
+    },
+    {
+      "metric": "Integration Success Rate (Dedicated Resources)",
+      "value": "92% hit financial synergy targets",
+      "source": "SEI Investments / Company Publication",
+      "date": "Jun 2025"
+    },
+    {
+      "metric": "Integration Success Rate (Under-Resourced)",
+      "value": "32% hit financial synergy targets",
+      "source": "SEI Investments / Company Publication",
+      "date": "Jun 2025"
+    },
+    {
+      "metric": "UK Asset Management M&A Volume (3-year period)",
+      "value": "146 transactions",
+      "source": "Brookline Capital Markets / AlphaSense M&A Screener",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Janus Henderson Take-Private Deal Value",
+      "value": "£4.5 billion ($6.0 billion)",
+      "source": "AlphaSense M&A Screener",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "DC Pension Private Asset Allocation Target (Mansion House)",
+      "value": "10% minimum by 2030 (50% UK-biased)",
+      "source": "UK Government / Kepler Cheuvreux",
+      "date": "Dec 2025"
+    }
+  ],
+  "consulting": {
+    "gaps": "Asset managers lack dedicated integration management resources — firms without them are 3x less likely to hit synergy targets. Legacy technology and data fragmentation makes operational leverage from mergers near-impossible to realise without specialist intervention. Most legacy systems are not 'AI-ready', creating severe bottlenecks as combined entities attempt to deploy generative AI and automated workflows post-merger. Cultural and talent management capabilities are chronically underdeveloped — 20% adviser attrition in consolidating wealth firms versus a 5% preservation benchmark. Integration work is persistently underestimated: boards frequently believe the work is complete once a transaction is signed, yet a rigorous 18-month integration cycle is typically required.",
+    "propositions": [
+      "Integration Management Office (IMO) Execution — Day 1 playbooks, 100-day plans, cross-functional synergy accountability frameworks",
+      "Enterprise Architecture & Data Harmonisation — unified target operating model design aligning business, data, and application architecture across merged entities",
+      "AI & Digital Transformation Strategy — frameworks for deploying AI in due diligence, workflow automation, portfolio analytics, and post-merger system rationalisation",
+      "Cultural Diagnostics & Change Management — talent retention frameworks, change communication strategies, and investment philosophy alignment to mitigate key portfolio manager and adviser attrition"
+    ],
+    "segments": [
+      "Strategy",
+      "Technology",
+      "Operations",
+      "Change Management"
+    ],
+    "feePool": "Massive upfront advisory fees during target screening, commercial due diligence, and deal structuring phases. Post-deal: lucrative 12–18 month retainers dedicated to technology implementation and platform integration. Long-term managed services contracts for middle- and back-office outsourcing (compliance, KYC/AML, fund administration). 68% of CFOs explicitly rely on external consulting firms for major one-time initiatives like M&A and regulatory compliance, ensuring recurring advisory demand throughout the consolidation wave.",
+    "talent": "PMI/IMO Project Managers with proven cross-border integration experience and executive synergy accountability skills. Enterprise Architects capable of mapping and integrating complex data infrastructure, cloud environments, and legacy-to-cloud migration layers. AI and Data Scientists for building advanced analytics toolkits, testing AI/ML models, and cleansing fragmented legacy data environments. Regulatory & Compliance Specialists with deep FCA Consumer Duty, prudential standards, and wealth governance expertise."
+  }
+}

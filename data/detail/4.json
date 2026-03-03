@@ -1,0 +1,306 @@
+{
+  "thesis": "The UK asset management industry is transitioning from experimental GenAI copilots toward autonomous agentic AI systems capable of executing multi-step investment workflows without continuous human oversight. BlackRock's 'Asimov' project exemplifies this shift—deploying AI agents that autonomously research companies, draft investment memos, and execute trades. The opportunity is structural: firms deploying agentic AI at scale stand to compress operating costs by 20–40% while simultaneously generating alpha through faster, data-driven decision-making across public and private markets. However, 67% of financial services firms cite talent shortage as their primary barrier, and only 1% of legacy environments have fully scaled AI capabilities.",
+  "lifecycle": {
+    "stage": "Emerging",
+    "agendaTime": "1–2 years (agentic AI specifically; broader AI/ML 5+ years)",
+    "catalyst": "Launch of GPT-4/Claude-class foundation models in 2023 proved that AI could handle complex reasoning tasks previously requiring human analysts. Asset managers recognised the leap from pattern recognition to autonomous decision support.",
+    "recentChange": "In the last 12 months, the shift from copilot to agent has accelerated dramatically. BlackRock publicly disclosed Asimov. LSEG reported 9x faster data extraction and 11% engineering productivity gains. 72% of UK organisations now have some form of AI adoption. The critical bottleneck has shifted from 'should we adopt AI' to 'our legacy data architecture cannot support it' — making agentic AI the forcing function for cloud migration and data governance investment."
+  },
+  "drivers": [
+    {
+      "name": "Foundation Model Capability Leap",
+      "impact": "GPT-4/Claude/Gemini-class models enable multi-step reasoning, code generation, and autonomous tool use. LSEG achieved 9x acceleration in data extraction.",
+      "source": "LSEG Earnings Call (Feb 2026), OpenAI, Anthropic",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Acute Cost Pressure Demands Automation",
+      "impact": "60–80% of IT budgets consumed by legacy maintenance. AI-ready cloud migration can cut monthly costs >20% and boost workflow productivity by 40%.",
+      "source": "Emkay Research, Neoxam, Motilal Oswal (Feb 2026)",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Private Markets Data Complexity",
+      "impact": "Alternative assets require ingesting unstructured data (PDFs, emails, spreadsheets). Agentic AI can automate due diligence across private credit, infrastructure, and real estate portfolios.",
+      "source": "LSEG Special Call (Nov 2025), Preqin",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Regulatory Push for Operational Resilience",
+      "impact": "FCA/PRA March 2025 deadline requires firms to prove system robustness. AI-driven monitoring and automated incident response become compliance enablers.",
+      "source": "FCA, PRA, Bank of England",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Talent Shortage as Accelerant",
+      "impact": "43% supply gap in AI/Data specialists, 38% in platform engineering. Firms must automate because they cannot hire fast enough.",
+      "source": "Quess Corp / INTRM (Feb 2026)",
+      "trend": "Stable"
+    }
+  ],
+  "barriers": [
+    {
+      "name": "Legacy Data Architecture Incompatibility",
+      "cost": "Only 1% of legacy environments fully scaled to AI. 40% of team time spent re-mapping data. 93% of financial executives say legacy systems block digital transformation.",
+      "affected": "CIOs, CTOs, Data Engineering teams",
+      "trend": "Stable"
+    },
+    {
+      "name": "Hallucination & Model Governance Risk",
+      "cost": "Autonomous AI agents executing trades or drafting client communications without robust guardrails risk regulatory breach and reputational damage. No standardised AI governance framework exists for UK financial services.",
+      "affected": "CROs, CCOs, Investment teams",
+      "trend": "Growing"
+    },
+    {
+      "name": "Talent Deficit Across the Stack",
+      "cost": "43% supply gap in AI/data roles. 38% gap in platform engineering. 26% gap in cloud infrastructure. Competition with Big Tech for top talent.",
+      "affected": "HR, CIOs, Consulting firms",
+      "trend": "Growing"
+    },
+    {
+      "name": "Regulatory Uncertainty on AI Accountability",
+      "cost": "FCA has not yet published definitive guidance on AI accountability in investment decision-making. Firms face ambiguity on liability when autonomous agents make errors.",
+      "affected": "CCOs, Legal teams, Board directors",
+      "trend": "Growing"
+    }
+  ],
+  "stakeholders": {
+    "assetManagers": "BlackRock deploying 'Asimov' agentic system for autonomous research and trading. Schroders leveraging Aladdin + Snowflake for AI-ready data architecture, enabling rapid product launches (UCITS ETF >$1bn in 4 months). Invesco upgrading Alpha/Hybrid platform but acknowledges execution risk. Traditional active managers without cloud-native data are locked out of AI benefits.",
+    "wealthPlatforms": "Quilter investing in adviser technology — 75% of adviser time currently on admin. Platforms need AI-powered personalisation and automated compliance to serve next-gen clients. FNZ classified as 'co-manufacturer' by FCA, raising stakes for AI governance on dominant platforms.",
+    "insurersPensions": "Pension funds and insurers on aging COBOL/PowerBuilder mainframes face the most acute AI readiness gap. XPS Pensions advising on legacy-to-AI transitions. Chesnara migrating HSBC Life (UK) onto modern SS&C stack as prerequisite for AI deployment.",
+    "regulators": "FCA escalating focus on technology resilience and AI governance. Bank of England concerned about concentration risk in hyperscale cloud providers. HM Treasury enacting Critical Third Party regime giving regulators direct oversight of cloud/AI vendors.",
+    "techVendors": "Infosys deploying Topaz AI fabric for legacy-to-cloud code translation. Tech Mahindra using SASVA platform for legacy logic decoding. Persistent Systems migrating 25-year-old bank platforms to Snowflake/AWS (~40% effort reduction). LSEG launching 'LSEG Everywhere' for AI-ready data delivery across multi-cloud.",
+    "consulting": "Advisory firms pivoting to AI-readiness assessments, data governance, and FinOps. Must demonstrate AI within own delivery models. LTIMindtree focused on mainframe modernisation. Nagarro on incremental refactoring. DataArt on capital markets AI use cases."
+  },
+  "competitive": {
+    "leaders": [
+      {
+        "name": "BlackRock",
+        "edge": "Asimov agentic AI system for autonomous investment research, memo drafting, and trade execution. Aladdin platform provides unmatched data foundation. £500m UK data centre AI partnership with Digital Gravity Partners."
+      },
+      {
+        "name": "LSEG",
+        "edge": "10-year Microsoft cloud partnership. 'LSEG Everywhere' delivers AI-ready financial data via Databricks/Snowflake. 9x data extraction acceleration, 11% engineering productivity gain. Retired legacy Eikon platform."
+      },
+      {
+        "name": "Schroders",
+        "edge": "Decade-long platform investment deploying Aladdin, eFront, Snowflake. Modernised foundation enabled rapid UCITS ETF launch ($1bn in 4 months). UST partnership for intelligent middle-office automation."
+      },
+      {
+        "name": "NatWest Group",
+        "edge": "Decommissioned 200 legacy applications in one year. AWS/Accenture collaboration for unified cloud-native data view. Digital updates delivered 4x faster than 2021."
+      },
+      {
+        "name": "Legal & General",
+        "edge": "Consolidated 9 legacy cloud environments to 2 core platforms (AWS + Microsoft). Tealium/Snowflake integration achieved 54% increase in call-to-lead conversions."
+      }
+    ],
+    "laggards": [
+      {
+        "name": "Mid-market wealth managers (cohort)",
+        "reason": "45% still rely on manual back-office processes. Clinging to outdated infrastructure during the largest intergenerational wealth transfer — £90bn in assets at risk of fleeing by end-2025."
+      },
+      {
+        "name": "Lift-and-shift asset managers (cohort)",
+        "reason": "Migrated monolithic architectures to cloud without re-architecting. 30–40% cloud waste. 60–80% of tech budgets trapped in routine maintenance, blocking AI investment."
+      }
+    ],
+    "whiteSpace": "Unified private markets data architecture — no single vendor solves data ingestion for private credit, infrastructure, and real estate. Holistic AI data governance with governed semantic layers. Mature FinOps frameworks for controlling cloud sprawl and consumption costs.",
+    "deals": "Nordic Capital/CVC/ADIA acquire Hargreaves Lansdown ($6.02bn, May 2024). Apax Partners acquires Zellis ($1.55bn, Apr 2024). SEGRO & Pure DC data centre JV (£1bn, Mar 2025). BlackRock & Digital Gravity UK data centre AI partnership (£500m, Sep 2025). Bridgepoint acquires Eckoh ($207m, Oct 2024). Gorilla Technology acquiring Shackleton Finance (pending FCA approval)."
+  },
+  "timeframe": {
+    "nearTerm": "LTAF eligible within ISAs from 2026, forcing platform modernisation. Regulatory audits (6–12 months) gating large-scale cloud transitions. Close Brothers migrating to cloud while decommissioning 25% of legacy servers. Gorilla/Shackleton AI-driven investment vehicle pending FCA approval.",
+    "mediumTerm": "Industry pivots from lift-and-shift to genuine cloud-native microservices (2027–2029). Core system replacements budgeted at 18–24 months. T+1 settlement (Oct 2027) forces real-time middle-office automation. Heartland Group targets full unified cloud platform by FY2028. Barclays targets >14% RoTE by 2028 from tech/AI investment.",
+    "longTerm": "Cloud 3.0 with multicloud integration and agentic architectures. LSEG projects autonomous AI agents consuming global financial data environments. Mainstream tokenisation of funds via DLT. Elimination of 60–80% maintenance 'complexity tax'. Global cyber insurance premiums reaching $30bn by end of decade."
+  },
+  "news": [
+    {
+      "date": "Feb 2026",
+      "headline": "LSEG reports 9x content extraction acceleration and 11% engineering productivity gain from AI/data modernisation",
+      "sourceType": "Earnings Call",
+      "significance": "Quantifies the productivity dividend of cloud-native AI-ready infrastructure."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Barclays reveals 89% of applications now on cloud; NatWest decommissions 200 legacy apps",
+      "sourceType": "Earnings Calls",
+      "significance": "Major UK banks approaching cloud migration completion, setting benchmark for asset managers."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "FCA/PRA/BoE sign MoU with ESAs on oversight of Critical Third-Party cloud providers",
+      "sourceType": "Regulatory News",
+      "significance": "Formalises cross-border regulatory coordination on cloud concentration risk."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "ISG reports European firms accelerating sovereign cloud adoption for resilience",
+      "sourceType": "Press Release",
+      "significance": "Sovereign cloud shifting from compliance tool to foundational infrastructure."
+    },
+    {
+      "date": "Dec 2025",
+      "headline": "Global survey of 4,300+ C-suite leaders reveals 23% of workforce time drained by legacy maintenance",
+      "sourceType": "Press Release (Rimini Street)",
+      "significance": "Quantifies the hidden productivity cost of technical debt at enterprise scale."
+    },
+    {
+      "date": "Nov 2025",
+      "headline": "T. Rowe Price deploys Genesis cloud solution for primary bond market workflows",
+      "sourceType": "Press Release",
+      "significance": "Major asset manager replacing self-built legacy system with cloud-native application."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "Bank of England and Accenture launch cloud-native RTGS payments infrastructure",
+      "sourceType": "Press Release",
+      "significance": "UK's core wholesale payments system modernised — sets precedent for industry."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "M&G decommissions 500+ applications, cuts AM cost-to-income ratio to 75%",
+      "sourceType": "Earnings Call",
+      "significance": "Demonstrates direct link between legacy retirement and margin improvement."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "Nephila Capital ($7bn AUM) selects SEI to modernise back/middle-office across UK and US",
+      "sourceType": "Press Release",
+      "significance": "Alternative asset manager outsourcing legacy infrastructure to specialist cloud provider."
+    },
+    {
+      "date": "Aug 2025",
+      "headline": "Quilter targets adviser productivity through new technology platform integration",
+      "sourceType": "Earnings Call",
+      "significance": "Addresses the finding that wealth advisers spend 75% of time on admin."
+    },
+    {
+      "date": "Mar 2025",
+      "headline": "Close Brothers decommissions 120 IT applications, 25% of servers, cuts tech headcount 30%",
+      "sourceType": "Earnings Release",
+      "significance": "Most granular public disclosure of tech-led cost savings in UK financial services."
+    }
+  ],
+  "dataPoints": [
+    {
+      "metric": "Total UK Investment Management AUM",
+      "value": "~£9 Trillion",
+      "source": "Mercia Asset Management",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "On-Platform DFM MPS Market Size",
+      "value": "£230 Billion",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Legacy IT Maintenance Burden",
+      "value": "60–80% of enterprise IT budgets",
+      "source": "Emkay Research",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Data Integration Productivity Gap",
+      "value": "40% of team time spent re-mapping data",
+      "source": "DataRobot",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Legacy Hardware E-Waste Value",
+      "value": "£370 Million in discarded metals/materials",
+      "source": "Cambridge Network",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "Core Workload Cloud Migration",
+      "value": "56% of financial institutions migrating",
+      "source": "AWS",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Cloud Migration Budget Overruns",
+      "value": "18% over budget (avg $315k waste)",
+      "source": "CloudBees",
+      "date": "Nov 2025"
+    },
+    {
+      "metric": "UK Corporate AI Adoption",
+      "value": "72% organisational adoption rate",
+      "source": "Spendesk",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Asset Management Fee Compression",
+      "value": "1.4bps yield reduction to 51.8bps",
+      "source": "Rathbones Group",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "AI-Driven Engineering Productivity Gain",
+      "value": "11% increase (9x faster data extraction)",
+      "source": "LSEG",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Legacy Server Decommissioning Impact",
+      "value": ">40% servers retired; 30% tech headcount cut",
+      "source": "Close Brothers Group",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "AI/Data Talent Supply Gap",
+      "value": "43%",
+      "source": "Quess Corp / INTRM",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Platform Engineering Supply Gap",
+      "value": "38%",
+      "source": "Quess Corp / INTRM",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Cloud & Infrastructure Talent Gap",
+      "value": "26%",
+      "source": "Quess Corp / INTRM",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Digital Transformation Failure Rate (Org Resistance)",
+      "value": "~85%",
+      "source": "ANSR",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Cloud Waste in Lift-and-Shift Environments",
+      "value": "30–40%",
+      "source": "Sutherland",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Financial Execs Blocked by Legacy Systems",
+      "value": "93%",
+      "source": "Clearwater Analytics",
+      "date": "Jan 2026"
+    }
+  ],
+  "consulting": {
+    "gaps": "~50% of organisations lack sufficient internal AI and data readiness expertise. In-house IT teams lack cloud security, automation, and multi-cloud management skills. Retiring COBOL developers taking undocumented institutional knowledge with them. No internal FinOps capability to control cloud sprawl post-migration.",
+    "propositions": [
+      "Cloud Architecture & Legacy Migration Execution",
+      "FinOps & Cloud Cost Optimisation",
+      "Data Strategy & AI-Readiness Assessments",
+      "Digital Operational Resilience (DORA/FCA) Compliance"
+    ],
+    "segments": [
+      "Technology",
+      "Strategy",
+      "Risk & Compliance",
+      "Operations",
+      "Change Management"
+    ],
+    "feePool": "Mid-market legacy app migration: $20k–$250k per application. Large enterprise core system modernisation: hundreds of millions. Shifting from one-off projects to multi-year MSAs with targeted SOWs. Successful migrations converting to long-term managed services contracts (ongoing maintenance, FinOps, IT support).",
+    "talent": "AI/Data & Analytics specialists (43% supply gap): GenAI optimisation, LLM fine-tuning, MLOps pipelines. Platform Engineers (38% gap): Infrastructure-as-Code, Kubernetes, multi-cloud reliability. Cloud & Infrastructure Engineers (26% gap): FinOps, cloud-native modernisation, performance automation. Cybersecurity & Risk Managers: Zero-trust architecture, AI-enabled threat detection. Legacy language specialists (COBOL, PowerBuilder) for safe decommissioning."
+  }
+}

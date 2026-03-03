@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UK Asset Management — Key Themes & Target Firms Analysis</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--purple:#A100FF;--darkPurple:#7117EA;--deepPurple:#440099;--black:#000;--white:#FFF;--grey50:#F8F7FA;--grey100:#EEEDF0;--grey200:#D4D2D9;--grey400:#8C8A93;--grey600:#53515A;--magenta:#FF0098;--blue:#0041F0;--teal:#00BFB3}
+body{font-family:'Graphik',system-ui,-apple-system,sans-serif;font-size:13px;background:var(--white);color:var(--black)}
+.wave-bg{position:absolute;top:0;left:0;right:0;height:220px;pointer-events:none;overflow:hidden;opacity:.55}
+.app{position:relative;padding:20px 20px 60px;max-width:100%}
+h1{font-size:22px;font-weight:700;margin-bottom:2px}
+.tabs{display:flex;gap:6px;margin:12px 0 20px}
+.tab{padding:8px 18px;border-radius:8px;font-weight:600;font-size:13px;border:none;cursor:pointer;transition:all .2s}
+.tab.active{background:var(--purple);color:var(--white)}
+.tab:not(.active){background:var(--grey100);color:var(--grey600)}
+.hint{color:var(--grey400);margin-bottom:10px;font-size:11px}
+.table-wrap{overflow-x:auto;border-radius:10px;border:1px solid var(--grey200);box-shadow:0 2px 12px rgba(161,0,255,.06)}
+table{width:100%;text-align:left;min-width:920px;border-collapse:collapse}
+thead th{padding:10px 8px;font-weight:600;cursor:pointer;font-size:11px;color:var(--deepPurple);border-bottom:2px solid var(--purple);white-space:nowrap;user-select:none}
+tbody tr{border-bottom:1px solid var(--grey100);transition:background .15s}
+tbody td{padding:10px 8px}
+.score-cell{text-align:center;font-weight:700;font-size:13px;min-width:40px}
+.score-bar-wrap{display:flex;align-items:center;gap:6px;justify-content:center}
+.score-bar{height:6px;width:50px;border-radius:3px;background:var(--grey100);overflow:hidden}
+.score-bar-fill{height:100%;border-radius:3px}
+.priority{display:inline-flex;align-items:center;justify-content:center;padding:4px 10px;border-radius:6px;font-weight:700;font-size:13px;background:var(--black);color:var(--white)}
+.arrow-btn{background:none;border:1px solid var(--grey200);border-radius:6px;cursor:pointer;padding:4px 8px;font-size:13px;color:var(--purple);font-weight:700;transition:all .15s}
+.arrow-btn:hover{background:var(--purple);color:var(--white)}
+.dim-legend{margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:11px}
+.dim-box{background:var(--grey50);border-radius:8px;padding:8px 10px;border:1px solid var(--grey100)}
+.dim-name{font-weight:600;color:var(--deepPurple)}
+.card{background:var(--white);border:1px solid var(--grey200);border-radius:10px;padding:16px;margin-bottom:14px}
+.card h3{font-size:14px;font-weight:700;color:var(--deepPurple);margin-bottom:8px}
+.card-teal{border-left:4px solid var(--teal)}
+.card-green{border-left:4px solid #00BFB3}
+.card-pink{border-left:4px solid #FF0098}
+.card-purple{border-left:4px solid var(--purple)}
+.back-btn{background:none;border:none;cursor:pointer;color:var(--purple);font-weight:600;font-size:13px;margin-bottom:14px;padding:0}
+.trend{font-size:10px;font-weight:600;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.trend-acc{background:#E8F5E9;color:#2E7D32}.trend-stable{background:#FFF8E1;color:#F57F17}.trend-growing{background:#FFEBEE;color:#C62828}.trend-dim{background:#E8F5E9;color:#2E7D32}
+.lifecycle{display:flex;gap:4px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.lc-dot{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700}
+.lc-active{background:var(--purple);color:var(--white)}.lc-inactive{background:var(--grey100);color:var(--grey400)}
+.lc-bar{width:16px;height:2px}.lc-bar-done{background:var(--purple)}.lc-bar-todo{background:var(--grey200)}
+.stake-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12px}
+.stake-box{background:var(--grey50);border-radius:8px;padding:10px;border:1px solid var(--grey100)}
+.stake-box b{color:var(--deepPurple);font-size:11px}
+.stake-box p{margin:4px 0 0;color:var(--grey600);font-size:11px;line-height:1.5}
+.prop-tag{font-size:11px;padding:4px 10px;border-radius:6px;background:#E8F5F5;color:#008C82;font-weight:500;display:inline-block;margin:2px}
+.logo{position:fixed;bottom:16px;left:20px;z-index:50;opacity:.85}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.placeholder{padding:24px;text-align:center;background:var(--grey50);border-radius:10px;border:2px dashed var(--grey200);color:var(--grey400)}
+.composite-badge{display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border-radius:8px;font-weight:800;font-size:14px;background:linear-gradient(135deg,var(--purple),var(--deepPurple));color:var(--white);letter-spacing:.3px}
+.type-pill{display:inline-flex;align-items:center;padding:3px 10px;border-radius:12px;font-size:10px;font-weight:600;white-space:nowrap}
+.type-am{background:#F3E8FF;color:#6B00D7}
+.type-servicer{background:#E0F7FA;color:#00796B}
+.type-admin{background:#FFF3E0;color:#E65100}
+.type-bank{background:#FFEBEE;color:#C62828}
+.type-manco{background:#E8F5E9;color:#2E7D32}
+.theme-link{display:inline-flex;align-items:center;padding:3px 10px;border-radius:12px;font-size:10px;font-weight:600;background:#F3E8FF;color:var(--deepPurple);cursor:pointer;transition:all .15s;border:1px solid transparent;margin:2px}
+.theme-link:hover{background:var(--purple);color:var(--white);border-color:var(--purple)}
+.signal-row{display:flex;gap:8px;align-items:flex-start;padding:10px 0;font-size:12px}
+.signal-row+.signal-row{border-top:1px solid var(--grey100)}
+.signal-icon{min-width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;background:var(--grey50);border:1px solid var(--grey100)}
+.firm-metric{background:var(--grey50);border-radius:8px;padding:10px 12px;border:1px solid var(--grey100);text-align:center}
+.firm-metric .fm-label{font-size:10px;color:var(--grey400);margin-bottom:4px;font-weight:500}
+.firm-metric .fm-value{font-size:14px;font-weight:700;color:var(--deepPurple)}
+.firm-metric .fm-sub{font-size:10px;color:var(--grey400);margin-top:2px}
+.loading-overlay{display:flex;align-items:center;justify-content:center;padding:60px;color:var(--purple);font-size:13px;gap:10px}
+.spinner{width:20px;height:20px;border:3px solid var(--grey200);border-top-color:var(--purple);border-radius:50%;animation:spin .6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.macro-row{cursor:pointer;user-select:none}
+.macro-row:hover{filter:brightness(.97)}
+.macro-label{font-weight:700;font-size:13px;display:flex;align-items:center;gap:8px}
+.macro-chevron{display:inline-flex;transition:transform .2s;font-size:14px;color:var(--purple)}
+.macro-chevron.open{transform:rotate(90deg)}
+.macro-pill{display:inline-flex;align-items:center;padding:3px 10px;border-radius:12px;font-size:10px;font-weight:700;letter-spacing:.3px}
+.macro-bigger{background:#E8D5FF;color:#5900B3}
+.macro-better{background:#E0F7FA;color:#00796B}
+.macro-bolder{background:#FFF3E0;color:#E65100}
+.macro-blameless{background:#F3E8FF;color:#6B00D7}
+.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;font-weight:700;font-size:12px;width:32px;height:24px}
+.pill-1{background:#F3E8FF;color:#6B00D7}.pill-2{background:#E8D5FF;color:#5900B3}.pill-3{background:#D6B8FF;color:#440099}.pill-4{background:#C490FF;color:#350080}.pill-5{background:#A100FF;color:#FFF}
+</style>
+</head>
+<body>
+
+<div class="wave-bg">
+  <svg width="100%" height="220" viewBox="0 0 1400 220" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="wg1" x1=".3" y1="0" x2=".9" y2="1"><stop offset="0%" stop-color="#D6A0FF" stop-opacity=".7"/><stop offset="40%" stop-color="#C77DFF" stop-opacity=".45"/><stop offset="70%" stop-color="#E0C0FF" stop-opacity=".25"/><stop offset="100%" stop-color="#F3E8FF" stop-opacity=".08"/></linearGradient>
+      <linearGradient id="wg2" x1=".5" y1="0" x2="1" y2=".8"><stop offset="0%" stop-color="#B060E0" stop-opacity=".4"/><stop offset="100%" stop-color="#D9B3FF" stop-opacity=".1"/></linearGradient>
+      <radialGradient id="wg3" cx=".65" cy=".3" r=".5"><stop offset="0%" stop-color="#C77DFF" stop-opacity=".15"/><stop offset="100%" stop-color="#C77DFF" stop-opacity="0"/></radialGradient>
+    </defs>
+    <ellipse cx="900" cy="60" rx="500" ry="120" fill="url(#wg3)"/>
+    <path d="M500-30Q700 50 900 35Q1100 15 1300 75Q1400 110 1450 90L1450-30Z" fill="url(#wg2)"/>
+    <path d="M600-20Q750 45 900 35Q1050 20 1200 65Q1350 110 1450 55L1450-20Z" fill="url(#wg1)"/>
+  </svg>
+</div>
+
+<div class="app" id="app"></div>
+
+<div class="logo">
+  <svg width="120" height="26" viewBox="0 0 520 112" fill="none">
+    <text x="0" y="88" font-family="system-ui,sans-serif" font-weight="700" font-size="96" fill="#000" letter-spacing="-2">accen</text>
+    <text x="282" y="88" font-family="system-ui,sans-serif" font-weight="700" font-size="96" fill="#000" letter-spacing="-2">ure</text>
+    <text x="248" y="88" font-family="system-ui,sans-serif" font-weight="700" font-size="96" fill="#000" letter-spacing="-2">t</text>
+    <path d="M295 10L315 28L295 46" stroke="#A100FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>
+</div>
+
+<script>
+const PALETTE=["#7117EA","#A100FF","#440099","#9B30FF","#CC66FF","#FF0098","#D6009A","#0041F0","#003CC5","#00BFB3","#008C82","#6B00D7","#8833DD","#B84DFF","#5900B3","#0066CC","#E040A0","#7B2FBE","#00A3A1","#8800CC"];
+
+const DIMS={maturity:{name:"Theme Maturity",desc:"How long-standing the challenge is (1–10)"},complexity:{name:"Complexity",desc:"Difficulty, cost and breadth of transformation (1–10)"},urgency:{name:"C-Suite Urgency",desc:"Board-level priority and time pressure (1–10)"},consultingDemand:{name:"Consulting Demand",desc:"Strength of external advisory demand (1–10)"},rightToWin:{name:"Accenture's Right to Win",desc:"Accenture's competitive positioning & capability fit (1–10)"}};
+const DK=Object.keys(DIMS);
+
+const stakeLabels={assetManagers:"Asset Managers",wealthPlatforms:"Wealth Platforms & Advisers",insurersPensions:"Insurers & Pension Funds",regulators:"Regulators",techVendors:"Technology Vendors & SIs",consulting:"Consulting & Advisory"};
+
+const MACRO_THEMES=[
+  {id:"bigger",name:"Bigger",color:"#5900B3",bg:"#E8D5FF",cls:"macro-bigger",desc:"Scale, consolidation & margin protection"},
+  {id:"better",name:"Better",color:"#00796B",bg:"#E0F7FA",cls:"macro-better",desc:"Technology, data & operational excellence"},
+  {id:"bolder",name:"Bolder",color:"#E65100",bg:"#FFF3E0",cls:"macro-bolder",desc:"New markets, products & structural shifts"},
+  {id:"blameless",name:"Blameless",color:"#6B00D7",bg:"#F3E8FF",cls:"macro-blameless",desc:"Regulatory compliance & risk management"}
+];
+
+const THEMES_DATA=[
+  {id:1,macro:"bigger",theme:"Cost-Out Transformation",short:"Cost-Out",narrative:"Permanent cost reduction programmes (abrdn £150m, M&G £230m, Schroders £150m) to protect margins while funding growth.",segment:"Traditional AMs",maturity:7,complexity:8,urgency:9,consultingDemand:8,rightToWin:10,total:42},
+  {id:4,macro:"better",theme:"Agentic AI & Advanced Analytics",short:"Agentic AI",narrative:"Shift from GenAI copilots to autonomous agentic systems (BlackRock 'Asimov'). Moving from efficiency to alpha generation. 67% cite talent shortage.",segment:"Cross-sector",maturity:3,complexity:9,urgency:9,consultingDemand:9,rightToWin:10,total:40},
+  {id:9,macro:"bigger",theme:"M&A / Consolidation & PMI",short:"M&A / PMI",narrative:"Nuveen–Schroders deal signals 'partner or perish'. <20% define integration strategy pre-deal. Massive PMI demand.",segment:"Cross-sector",maturity:7,complexity:8,urgency:8,consultingDemand:9,rightToWin:8,total:40},
+  {id:7,macro:"better",theme:"Data Governance & Lineage Crisis",short:"Data Gov",narrative:"Only 6% of firms actively monitor data quality. 'Dirty data' blocks AI deployment and regulatory reporting.",segment:"Cross-sector",maturity:5,complexity:8,urgency:8,consultingDemand:8,rightToWin:9,total:38},
+  {id:5,macro:"better",theme:"Legacy Tech Debt & Cloud Migration",short:"Tech Debt",narrative:"Back/middle office burdened by technical debt ($370m+ wasted annually). ~40% productivity gap from data issues.",segment:"Traditional AMs",maturity:6,complexity:6,urgency:8,consultingDemand:8,rightToWin:10,total:38},
+  {id:12,macro:"bigger",theme:"Outsourcing & Platformisation",short:"Outsourcing",narrative:"Moving from BPO to strategic partnerships. Outsourced trading for liquidity access. COOs prefer unified platforms.",segment:"Cross-sector",maturity:8,complexity:7,urgency:7,consultingDemand:7,rightToWin:9,total:38},
+  {id:11,macro:"bolder",theme:"Pension De-risking & Bulk Annuity",short:"Pension De-risk",narrative:"Post-LDI crisis driving simpler strategies. Record PRT demand. DB-to-DC transition. £5.5tn intergenerational wealth transfer.",segment:"Pensions",maturity:7,complexity:7,urgency:8,consultingDemand:7,rightToWin:8,total:37},
+  {id:15,macro:"better",theme:"Digital Client Engagement in UK Asset Management",short:"Digital CX",narrative:"45% of UK wealth firms rely on manual processes. Only 57% feel ready for Millennial/Gen Z clients.",segment:"Wealth",maturity:6,complexity:6,urgency:8,consultingDemand:7,rightToWin:9,total:36},
+  {id:20,macro:"better",theme:"RegTech & Predictive Compliance Automation",short:"RegTech",narrative:"Manual compliance oversight increasingly unviable. Predictive analytics scanning regulatory changes, identifying gaps, automating reporting.",segment:"Cross-sector",maturity:5,complexity:8,urgency:6,consultingDemand:8,rightToWin:7,total:34},
+  {id:8,macro:"bigger",theme:"Active-to-Passive Fee Compression",short:"Fee Compression",narrative:"Structural migration to passive eroding active margins (1-2bps/yr decline). 'Race to the bottom' pricing.",segment:"Traditional AMs",maturity:8,complexity:5,urgency:7,consultingDemand:6,rightToWin:6,total:32},
+  {id:2,macro:"bolder",theme:"Private Markets Retailisation",short:"Pvt Mkts Retail",narrative:"Democratising alternatives for private wealth ($140tn market, ~1% allocated). LTAFs, semi-liquid vehicles, strategic partnerships.",segment:"Alts / Wealth",maturity:4,complexity:8,urgency:7,consultingDemand:6,rightToWin:7,total:32},
+  {id:14,macro:"bolder",theme:"Sovereign / Institutional Partnerships",short:"Sovereign",narrative:"SWFs moving from LP to GP-stake owners. UK National Wealth Fund (£27.8bn) crowding in private capital.",segment:"Sovereign",maturity:5,complexity:8,urgency:7,consultingDemand:7,rightToWin:4,total:31},
+  {id:6,macro:"blameless",theme:"Regulatory Change (Consumer Duty, SDR, Solvency UK)",short:"Regulation",narrative:"FCA Consumer Duty demands continuous fair value evidencing. SDR requires granular data lineage. Solvency UK unlocks productive finance.",segment:"Cross-sector",maturity:6,complexity:5,urgency:6,consultingDemand:6,rightToWin:6,total:29},
+  {id:17,macro:"bolder",theme:"Productive Finance & Energy Transition Infrastructure",short:"Energy Transition",narrative:"£725bn UK infrastructure strategy with £100bn clean energy over 5yrs. Solvency UK unlocking £100bn from insurers.",segment:"Insurers / Pensions",maturity:4,complexity:9,urgency:4,consultingDemand:8,rightToWin:2,total:27},
+  {id:13,macro:"blameless",theme:"ESG Data & Greenwashing Risk",short:"ESG Data",narrative:"Voluntary to mandatory disclosure. Satellite/geolocation data for verification. SDR labelling creating data lineage demands.",segment:"Cross-sector",maturity:6,complexity:6,urgency:5,consultingDemand:6,rightToWin:4,total:27},
+  {id:10,macro:"better",theme:"Tokenisation & Digital Assets in UK Asset Management",short:"Tokenisation",narrative:"Shifting from speculation to market infrastructure. UK Digital Securities Sandbox, PISCES, Lloyds tokenised deposit pilot.",segment:"Mkt Infra",maturity:2,complexity:8,urgency:5,consultingDemand:5,rightToWin:6,total:26},
+  {id:19,macro:"blameless",theme:"Green & Sustainable Fixed Income",short:"Green Bonds",narrative:"Global sustainable finance market approaching $27tn by 2031. Green bond issuance showing negligible greenium.",segment:"Cross-sector",maturity:5,complexity:5.5,urgency:5,consultingDemand:5,rightToWin:4,total:24.5}
+];
+
+let DATA={themes:THEMES_DATA.map((t,i)=>({...t,color:PALETTE[i%PALETTE.length]})),detailData:{}};
+
+let state={page:"table",sort:"total",sortDir:"desc",expanded:null,detail:null,firmExpanded:null,firmDetail:null,macroExpanded:{bigger:true,better:true,bolder:true,blameless:true}};
+
+async function loadData(){
+  try{
+    const r=await fetch("data/themes.json");
+    if(r.ok){
+      const themes=await r.json();
+      DATA.themes=themes.map((t,i)=>({...t,color:PALETTE[i%PALETTE.length]}));
+    }
+  }catch(e){}
+  render();
+  preloadAllDetails();
+}
+
+async function loadDetail(id){
+  if(DATA.detailData[id]) return DATA.detailData[id];
+  try{
+    const r=await fetch(`data/detail/${id}.json`);
+    if(r.ok){DATA.detailData[id]=await r.json();return DATA.detailData[id]}
+  }catch(e){}
+  return null;
+}
+
+async function preloadAllDetails(){
+  const ids=DATA.themes.map(t=>t.id);
+  await Promise.allSettled(ids.map(async id=>{
+    if(DATA.detailData[id]) return;
+    try{
+      const r=await fetch(`data/detail/${id}.json`);
+      if(r.ok) DATA.detailData[id]=await r.json();
+    }catch(_){}
+  }));
+}
+
+function scoreColor(v,max=10){
+  const pct=v/max;
+  if(pct>=.8) return{bg:"#D1FAE5",fg:"#065F46",bar:"#059669"};
+  if(pct>=.6) return{bg:"#E0F2FE",fg:"#0C4A6E",bar:"#0284C7"};
+  if(pct>=.4) return{bg:"#FEF9C3",fg:"#713F12",bar:"#CA8A04"};
+  return{bg:"#FFE4E6",fg:"#9F1239",bar:"#E11D48"};
+}
+
+function scoreCell(v,max=10){
+  const c=scoreColor(v,max);
+  const pct=Math.round((v/max)*100);
+  return `<td class="score-cell"><div class="score-bar-wrap"><span style="color:${c.fg};min-width:22px">${v%1===0?v:v.toFixed(1)}</span><div class="score-bar"><div class="score-bar-fill" style="width:${pct}%;background:${c.bar}"></div></div></div></td>`;
+}
+
+function totalBadge(v){
+  const pct=v/50;
+  let bg;
+  if(pct>=.76) bg="linear-gradient(135deg,#059669,#065F46)";
+  else if(pct>=.64) bg="linear-gradient(135deg,#0284C7,#0C4A6E)";
+  else if(pct>=.52) bg="linear-gradient(135deg,#CA8A04,#713F12)";
+  else bg="linear-gradient(135deg,#E11D48,#9F1239)";
+  return `<span style="display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;border-radius:8px;font-weight:800;font-size:14px;background:${bg};color:#FFF;letter-spacing:.3px">${v%1===0?v:v.toFixed(1)}</span>`;
+}
+
+const prior=v=>`<span class="priority">${v%1===0?v:v.toFixed(1)}</span>`;
+const shortDim=d=>DIMS[d].name.replace("Accenture's ","").split(" / ")[0];
+const trendBadge=t=>{const m={Accelerating:"trend-acc",Stable:"trend-stable",Growing:"trend-growing",Diminishing:"trend-dim"};return`<span class="trend ${m[t]||'trend-stable'}">${t}</span>`};
+
+function getMacroAvg(macroId){
+  const items=DATA.themes.filter(t=>t.macro===macroId);
+  if(!items.length) return null;
+  const avg=k=>items.reduce((s,t)=>s+t[k],0)/items.length;
+  return{maturity:avg("maturity"),complexity:avg("complexity"),urgency:avg("urgency"),consultingDemand:avg("consultingDemand"),rightToWin:avg("rightToWin"),total:avg("total"),count:items.length};
+}
+
+function renderTable(){
+  const macroOrder=["bigger","better","bolder","blameless"];
+  let h=`<p class="hint">Click macro theme row to collapse / expand · Click → to open theme detail</p>`;
+  h+=`<div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap">`;
+  MACRO_THEMES.forEach(m=>{
+    const isOpen=state.macroExpanded[m.id];
+    h+=`<button onclick="toggleMacro('${m.id}')" style="display:flex;align-items:center;gap:6px;padding:6px 14px;border-radius:8px;border:2px solid ${m.color};background:${isOpen?m.bg:'var(--white)'};cursor:pointer;font-weight:600;font-size:12px;color:${m.color};transition:all .15s"><span style="font-size:11px">${isOpen?'▼':'▶'}</span>${m.name}<span style="font-weight:400;font-size:10px;opacity:.7">${m.desc}</span></button>`;
+  });
+  h+=`</div>`;
+  h+=`<div class="table-wrap"><table><thead><tr style="background:var(--grey50)">`;
+  h+=`<th style="width:32px">#</th>`;
+  h+=`<th style="min-width:200px">Theme</th>`;
+  h+=`<th style="width:80px;cursor:default">Segment</th>`;
+  DK.forEach(d=>{h+=`<th style="text-align:center;width:100px" title="${DIMS[d].desc}">${shortDim(d)}</th>`});
+  h+=`<th style="text-align:center;width:75px">Total</th>`;
+  h+=`<th style="width:32px;cursor:default"></th></tr></thead><tbody>`;
+
+  let rank=1;
+  macroOrder.forEach(macroId=>{
+    const macro=MACRO_THEMES.find(m=>m.id===macroId);
+    const isOpen=state.macroExpanded[macroId];
+    const items=DATA.themes.filter(t=>t.macro===macroId).sort((a,b)=>b.total-a.total);
+    const avg=getMacroAvg(macroId);
+    if(!avg) return;
+
+    h+=`<tr class="macro-row" style="background:${macro.bg};cursor:pointer" onclick="toggleMacro('${macroId}')" onmouseenter="this.style.filter='brightness(.95)'" onmouseleave="this.style.filter='none'">`;
+    h+=`<td></td>`;
+    h+=`<td colspan="1"><div class="macro-label"><span class="macro-chevron ${isOpen?'open':''}">▶</span><span class="macro-pill ${macro.cls}">${macro.name}</span><span style="font-size:11px;color:${macro.color}">${items.length} themes</span></div></td>`;
+    h+=`<td></td>`;
+
+    if(!isOpen){
+      DK.forEach(d=>{
+        const v=avg[d];
+        const c=scoreColor(v);
+        const pct=Math.round((v/10)*100);
+        h+=`<td class="score-cell"><div class="score-bar-wrap"><span style="color:${c.fg};min-width:22px;font-style:italic">${v.toFixed(1)}</span><div class="score-bar"><div class="score-bar-fill" style="width:${pct}%;background:${c.bar}"></div></div></div></td>`;
+      });
+      h+=`<td style="text-align:center">${totalBadge(avg.total)}</td>`;
+    } else {
+      DK.forEach(()=>{h+=`<td></td>`});
+      h+=`<td></td>`;
+    }
+    h+=`<td></td></tr>`;
+
+    if(isOpen){
+      items.forEach(t=>{
+        const isExp=state.expanded===t.id;
+        const bg2=isExp?"#F5EEFF":"var(--white)";
+        h+=`<tr style="background:${bg2};cursor:pointer" onclick="toggleExpand(${t.id})" onmouseenter="this.style.background=this.dataset.exp==='1'?'#F5EEFF':'#FAF5FF'" onmouseleave="this.style.background='${bg2}'" data-exp="${isExp?1:0}">`;
+        h+=`<td style="color:var(--grey400);font-size:12px;text-align:center">${rank}</td>`;
+        h+=`<td style="font-weight:500;font-size:12px"><span style="border-left:3px solid ${t.color};padding-left:8px">${t.theme}</span>`;
+        if(isExp) h+=`<p style="font-weight:400;color:var(--grey600);margin-top:6px;font-size:11px;padding-left:11px;line-height:1.5">${t.narrative}</p>`;
+        h+=`</td>`;
+        h+=`<td style="color:var(--grey400);font-size:11px">${t.segment}</td>`;
+        DK.forEach(d=>{h+=scoreCell(t[d])});
+        h+=`<td style="text-align:center">${totalBadge(t.total)}</td>`;
+        h+=`<td style="text-align:center"><button class="arrow-btn" onclick="event.stopPropagation();showDetail(${t.id})">→</button></td>`;
+        h+=`</tr>`;
+        rank++;
+      });
+    } else {
+      rank+=items.length;
+    }
+  });
+
+  h+=`</tbody></table></div>`;
+  h+=`<div class="dim-legend">${DK.map(d=>`<div class="dim-box"><span class="dim-name">${DIMS[d].name}:</span> <span style="color:var(--grey600)">${DIMS[d].desc}</span></div>`).join("")}</div>`;
+  return h;
+}
+
+function renderDetail(id){
+  const t=DATA.themes.find(x=>x.id===id);if(!t)return"";
+  const d=DATA.detailData[id];
+  const macro=MACRO_THEMES.find(m=>m.id===t.macro);
+  let h=`<button class="back-btn" onclick="hideDetail()">← Back to ${state.page==='firms'||state._fromFirm?'Firms':'Matrix'}</button>`;
+  h+=`<div style="border-left:4px solid ${t.color};padding-left:14px;margin-bottom:18px"><h2 style="font-size:18px;font-weight:700">${t.theme}</h2><div style="display:flex;gap:8px;align-items:center;margin-top:4px"><span class="macro-pill ${macro?macro.cls:''}">${macro?macro.name:''}</span><span style="font-size:12px;color:var(--grey400)">${t.segment}</span></div></div>`;
+  h+=`<div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap">`;
+  DK.forEach(k=>{
+    const c=scoreColor(t[k]);
+    h+=`<div style="background:var(--grey50);border-radius:8px;padding:8px 14px;text-align:center;border:1px solid var(--grey100)"><div style="font-size:10px;color:var(--grey400);margin-bottom:2px">${shortDim(k)}</div><span style="font-weight:700;font-size:14px;color:${c.fg}">${t[k]%1===0?t[k]:t[k].toFixed(1)}</span><span style="font-size:10px;color:var(--grey400)">/10</span></div>`;
+  });
+  h+=`<div style="background:var(--black);border-radius:8px;padding:8px 14px;text-align:center"><div style="font-size:10px;color:rgba(255,255,255,.6);margin-bottom:2px">Total</div><span style="color:#FFF;font-weight:700;font-size:14px">${t.total%1===0?t.total:t.total.toFixed(1)}</span><span style="font-size:10px;color:rgba(255,255,255,.4)">/50</span></div></div>`;
+  if(!d){
+    h+=`<div class="card card-purple"><h3>Summary</h3><p style="color:var(--grey600);font-size:13px">${t.narrative}</p></div>`;
+    h+=`<div class="placeholder"><p style="font-weight:600;margin-bottom:4px">Deep research not yet loaded</p><p style="font-size:12px">Add a <code>data/detail/${t.id}.json</code> file to populate this view.</p></div>`;
+    return h;
+  }
+  h+=`<div class="card card-purple"><h3>Executive Thesis</h3><p style="color:var(--grey600);font-size:13px;line-height:1.6">${d.thesis}</p></div>`;
+  if(d.lifecycle){
+    const stages=["Nascent","Emerging","Inflecting","Maturing","Entrenched"],idx=stages.indexOf(d.lifecycle.stage);
+    h+=`<div class="card card-purple"><h3>Maturity & Lifecycle</h3><div class="lifecycle">`;
+    stages.forEach((s,i)=>{h+=`<div style="display:flex;align-items:center;gap:4px"><div class="lc-dot ${i<=idx?'lc-active':'lc-inactive'}">${i+1}</div><span style="font-size:11px;font-weight:${i===idx?700:400};color:${i===idx?'var(--deepPurple)':'var(--grey400)'}">${s}</span>${i<4?`<div class="lc-bar ${i<idx?'lc-bar-done':'lc-bar-todo'}"></div>`:""}</div>`});
+    h+=`</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12px;color:var(--grey600)">`;
+    h+=`<div><b style="color:var(--deepPurple)">On C-suite agenda:</b> ${d.lifecycle.agendaTime}</div>`;
+    h+=`<div><b style="color:var(--deepPurple)">Original catalyst:</b> ${d.lifecycle.catalyst}</div>`;
+    h+=`<div style="grid-column:1/-1"><b style="color:var(--deepPurple)">Last 12 months:</b> ${d.lifecycle.recentChange}</div></div></div>`;
+  }
+  if(d.drivers&&d.barriers){
+    h+=`<div class="two-col">`;
+    h+=`<div class="card card-green"><h3>Key Drivers & Tailwinds</h3>`;
+    d.drivers.forEach((dr,i)=>{h+=`<div style="margin-bottom:10px;padding-bottom:8px;${i<d.drivers.length-1?'border-bottom:1px solid var(--grey100)':''}"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px"><b style="font-size:12px">${dr.name}</b>${trendBadge(dr.trend)}</div><p style="font-size:11px;color:var(--grey600);margin:2px 0">${dr.impact}</p><span style="font-size:10px;color:var(--grey400)">${dr.source}</span></div>`});
+    h+=`</div>`;
+    h+=`<div class="card card-pink"><h3>Key Barriers & Headwinds</h3>`;
+    d.barriers.forEach((b,i)=>{h+=`<div style="margin-bottom:10px;padding-bottom:8px;${i<d.barriers.length-1?'border-bottom:1px solid var(--grey100)':''}"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px"><b style="font-size:12px">${b.name}</b>${trendBadge(b.trend)}</div><p style="font-size:11px;color:var(--grey600);margin:2px 0">${b.cost}</p><span style="font-size:10px;color:var(--grey400)">Affects: ${b.affected}</span></div>`});
+    h+=`</div></div>`;
+  }
+  if(d.stakeholders){
+    h+=`<div class="card card-purple"><h3>Impacted Stakeholders</h3><div class="stake-grid">`;
+    Object.entries(d.stakeholders).forEach(([k,v])=>{h+=`<div class="stake-box"><b>${stakeLabels[k]||k}</b><p>${v}</p></div>`});
+    h+=`</div></div>`;
+  }
+  if(d.competitive){
+    h+=`<div class="card card-purple"><h3>Competitive Landscape</h3><div class="two-col">`;
+    h+=`<div><div style="font-size:11px;font-weight:700;color:var(--deepPurple);margin-bottom:6px">Leaders</div>`;
+    d.competitive.leaders.forEach(l=>{h+=`<div style="margin-bottom:8px"><b style="font-size:12px">${l.name}</b><p style="font-size:11px;color:var(--grey600);margin:2px 0 0">${l.edge}</p></div>`});
+    h+=`</div><div><div style="font-size:11px;font-weight:700;color:#C62828;margin-bottom:6px">Laggards / At Risk</div>`;
+    d.competitive.laggards.forEach(l=>{h+=`<div style="margin-bottom:8px"><b style="font-size:12px">${l.name}</b><p style="font-size:11px;color:var(--grey600);margin:2px 0 0">${l.reason}</p></div>`});
+    h+=`</div></div>`;
+    h+=`<div style="margin-top:10px;padding:10px;background:#F5EEFF;border-radius:8px;font-size:11px"><b style="color:var(--deepPurple)">White Space:</b> <span style="color:var(--grey600)">${d.competitive.whiteSpace}</span></div>`;
+    if(d.competitive.deals&&d.competitive.deals.length){
+      h+=`<div style="margin-top:10px"><div style="font-size:11px;font-weight:700;color:var(--deepPurple);margin-bottom:6px">Key Deals & Partnerships</div>`;
+      if(Array.isArray(d.competitive.deals)){
+        d.competitive.deals.forEach((dl,i)=>{h+=`<div style="display:flex;justify-content:space-between;padding:4px 0;${i<d.competitive.deals.length-1?'border-bottom:1px solid var(--grey100)':''};font-size:11px"><span style="font-weight:500">${dl.name}</span><span style="color:var(--grey400)">${dl.date}</span><span style="font-weight:700;color:var(--purple)">${dl.value}</span></div>`});
+      } else {
+        h+=`<p style="font-size:11px;color:var(--grey600);line-height:1.6">${d.competitive.deals}</p>`;
+      }
+      h+=`</div>`;
+    }
+    h+=`</div>`;
+  }
+  if(d.timeframe){
+    h+=`<div class="card card-purple"><h3>Timeframe & Phasing</h3><div class="three-col">`;
+    [{k:"nearTerm",l:"0–12 months",c:"#FF0098"},{k:"mediumTerm",l:"1–3 years",c:"#A100FF"},{k:"longTerm",l:"3–5+ years",c:"#440099"}].forEach(({k,l,c})=>{
+      h+=`<div style="border-top:3px solid ${c};padding-top:8px"><div style="font-size:11px;font-weight:700;color:${c};margin-bottom:4px">${l}</div><p style="font-size:11px;color:var(--grey600);margin:0;line-height:1.5">${d.timeframe[k]}</p></div>`;
+    });
+    h+=`</div></div>`;
+  }
+  if(d.news){
+    h+=`<div class="card card-purple"><h3>Key News & Events (Last 12 months)</h3>`;
+    d.news.forEach((n,i)=>{h+=`<div style="display:flex;gap:10px;margin-bottom:8px;padding-bottom:8px;${i<d.news.length-1?'border-bottom:1px solid var(--grey100)':''}"><div style="min-width:70px;font-size:11px;font-weight:600;color:var(--purple)">${n.date}</div><div><div style="font-size:12px;font-weight:600">${n.headline}</div><div style="font-size:10px;color:var(--grey400)">${n.sourceType}</div><div style="font-size:11px;color:var(--grey600)">${n.significance}</div></div></div>`});
+    h+=`</div>`;
+  }
+  if(d.dataPoints){
+    h+=`<div class="card card-purple"><h3>Key Data Points</h3><div style="overflow-x:auto"><table style="width:100%;font-size:11px;min-width:600px"><thead><tr style="background:var(--grey50)">`;
+    ["Metric","Value","Source","Date"].forEach(c=>{h+=`<th style="text-align:left;padding:6px 8px;font-weight:600;color:var(--deepPurple);border-bottom:2px solid var(--purple)">${c}</th>`});
+    h+=`</tr></thead><tbody>`;
+    d.dataPoints.forEach(dp=>{h+=`<tr style="border-bottom:1px solid var(--grey100)"><td style="padding:6px 8px;font-weight:500">${dp.metric}</td><td style="padding:6px 8px;font-weight:700;color:var(--purple)">${dp.value}</td><td style="padding:6px 8px;color:var(--grey400)">${dp.source}</td><td style="padding:6px 8px;color:var(--grey400)">${dp.date}</td></tr>`});
+    h+=`</tbody></table></div></div>`;
+  }
+  if(d.consulting){
+    h+=`<div class="card card-teal"><h3>Consulting & Advisory Implications</h3>`;
+    h+=`<p style="font-size:12px;color:var(--grey600);margin-bottom:10px"><b style="color:var(--deepPurple)">Capability gaps:</b> ${d.consulting.gaps}</p>`;
+    h+=`<div style="margin-bottom:10px"><b style="font-size:11px;color:var(--deepPurple)">Priority propositions:</b><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">${d.consulting.propositions.map(p=>`<span class="prop-tag">${p}</span>`).join("")}</div></div>`;
+    const segs=Array.isArray(d.consulting.segments)?d.consulting.segments.join(", "):d.consulting.segments;
+    h+=`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px;color:var(--grey600)">`;
+    h+=`<div><b style="color:var(--deepPurple)">Segments:</b> ${segs}</div>`;
+    h+=`<div><b style="color:var(--deepPurple)">Fee pool:</b> ${d.consulting.feePool}</div>`;
+    h+=`<div style="grid-column:1/-1"><b style="color:var(--deepPurple)">Talent demand:</b> ${d.consulting.talent}</div></div></div>`;
+  }
+  return h;
+}
+
+function render(){
+  const app=document.getElementById("app");
+  if(state.detail!==null){app.innerHTML=renderDetail(state.detail);return}
+  if(state.firmDetail!==null){app.innerHTML=renderFirmDetail(state.firmDetail);return}
+  let h=`<h1>UK Asset Management — Key Themes Analysis</h1>`;
+  h+=`<div class="tabs">`;
+  h+=`<button class="tab ${state.page==="table"?"active":""}" onclick="setPage('table')">Scoring Matrix</button>`;
+  h+=`<button class="tab ${state.page==="firms"?"active":""}" onclick="setPage('firms')">Target Firms</button>`;
+  h+=`<button class="tab ${state.page==="signals"?"active":""}" onclick="setPage('signals')">Demand Signals</button>`;
+  h+=`</div>`;
+  if(state.page==="table")h+=renderTable();
+  else if(state.page==="firms")h+=renderFirms();
+  else if(state.page==="signals")h+=renderSignals();
+  app.innerHTML=h;
+}
+
+function setPage(p){state.page=p;state.expanded=null;state.firmExpanded=null;render()}
+function toggleExpand(id){state.expanded=state.expanded===id?null:id;render()}
+function toggleFirmExpand(id){state.firmExpanded=state.firmExpanded===id?null:id;render()}
+function toggleMacro(id){state.macroExpanded[id]=!state.macroExpanded[id];render()}
+
+async function showDetail(id){
+  state.detail=id;state.firmDetail=null;
+  const app=document.getElementById("app");
+  if(!DATA.detailData[id]){
+    app.innerHTML=`<button class="back-btn" onclick="hideDetail()">← Back</button><div class="loading-overlay"><div class="spinner"></div>Loading theme detail…</div>`;
+    await loadDetail(id);
+  }
+  render();window.scrollTo(0,0);
+}
+function hideDetail(){state.detail=null;render()}
+function showFirmDetail(id){state.firmDetail=id;state.detail=null;render();window.scrollTo(0,0)}
+function hideFirmDetail(){state.firmDetail=null;render()}
+
+/* ── FIRMS ── */
+const FIRMS_DATA=[
+{id:1,name:"BlackRock",type:"Asset Manager",typeClass:"type-am",ukHC:"~3,500",globalScale:"$11.6tn AUM",scores:{ukHC:5,transform:5,aiTech:5,reg:4,ma:5,privMkts:5},linkedThemes:[4,5,9,2,6,10],signals:["Aladdin platform build-out & commercialisation","HPS Investment Partners acquisition integration ($12bn)","AI-driven portfolio analytics (Asimov agentic programme)","UK DC & wealth channel expansion","SDR sustainability labelling compliance"],keyFacts:["World's largest asset manager since 2009","iShares dominates UK retail fund market with £95bn+","Aladdin technology embedded across global institutional portfolios","Completed HPS acquisition Jul 2025 adding £165bn private credit AUM"]},
+{id:2,name:"LGIM (Legal & General)",type:"Asset Manager",typeClass:"type-am",ukHC:"~5,500",globalScale:"£1.1tn AUM",scores:{ukHC:5,transform:5,aiTech:4,reg:5,ma:4,privMkts:5},linkedThemes:[2,1,11,5,17],signals:["Blackstone strategic partnership for credit platform","Private markets scale-up to £65bn AUM","L&G Mastertrust surpassed £30bn AUM","Operating model simplification programme","DC default investment redesign & productive finance allocation"],keyFacts:["Largest UK-headquartered asset manager","L&G Mastertrust reached £30bn Jan 2025","Private markets AUM grew materially to £65bn in H1 2025","IPE Top 500 #1 UK-headquartered manager"]},
+{id:3,name:"Schroders",type:"Asset Manager",typeClass:"type-am",ukHC:"~5,000",globalScale:"£817bn AUM",scores:{ukHC:5,transform:5,aiTech:4,reg:5,ma:3,privMkts:5},linkedThemes:[2,10,8,6,15],signals:["Schroders Capital gained £4.5bn net new business","Active ETF range launch in Europe","Tokenisation & blockchain programme for fund operations","Wealth integration & adviser platform development","SDR label adoption across fund range"],keyFacts:["Ranked #2 for brand strength among UK institutional investors","Schroders Capital private markets platform growing rapidly","Launching active ETFs as strategic response to fee compression","Vocal proponent of tokenisation as cost/process lever"]},
+{id:4,name:"HSBC",type:"Bank / Servicer",typeClass:"type-bank",ukHC:"~40,000",globalScale:"$3tn+ AUC",scores:{ukHC:5,transform:5,aiTech:5,reg:5,ma:5,privMkts:4},linkedThemes:[1,4,10,12,5],signals:["Major group restructuring into 4 business divisions (Jan 2025)","$1.8bn cost savings target by end 2026","Tokenised Deposit Service launched in 4 markets","HM Treasury appointed HSBC tokenisation platform for DIGIT sovereign bond","Canary Wharf HQ relocation planning; AI platform investment"],keyFacts:["UK revenue reached $12.9bn in 2025, up 5%","Full Hang Seng Bank acquisition completed ($14bn)","First major UK bank to withdraw from Net-Zero Banking Alliance","Restructured into Hong Kong, UK, CIB, and IWPB divisions"]},
+{id:5,name:"BNY",type:"Custodian / Servicer",typeClass:"type-servicer",ukHC:"~4,000",globalScale:"$52tn+ AUC/AUA",scores:{ukHC:5,transform:5,aiTech:5,reg:4,ma:4,privMkts:4},linkedThemes:[4,5,9,12,10],signals:["Enterprise AI platform 'Eliza' deployment across operations","Company reimagination programme under CEO Robin Vince","Milestone Group acquisition for fund management technology","ETF and private markets servicing infrastructure build","T+1 settlement readiness programme"],keyFacts:["World's leading custodian and collateral manager","Primary settlement agent for US government securities","AI platform named after Eliza Hamilton","$52tn+ in assets under custody and administration"]},
+{id:6,name:"M&G",type:"Asset Manager",typeClass:"type-am",ukHC:"~5,000",globalScale:"£346bn AUMA",scores:{ukHC:5,transform:5,aiTech:4,reg:4,ma:3,privMkts:5},linkedThemes:[1,2,8,5,12],signals:["Major cost savings programme through 2025","Active UCITS ETF launch with UK listings","Private markets & semi-liquid fund build-out","Operating model transformation programme","With-profits book modernisation"],keyFacts:["£346bn AUMA at year-end 2024","Moved into active UCITS ETFs with UK registrations","Cost savings targets actively pursued","Strong push into private markets and alternatives"]},
+{id:7,name:"J.P. Morgan AM & Securities Services",type:"Asset Manager / Servicer",typeClass:"type-am",ukHC:"~8,000",globalScale:"$3.6tn AM / $35tn AUC",scores:{ukHC:5,transform:4,aiTech:5,reg:4,ma:4,privMkts:4},linkedThemes:[4,5,10,15,12],signals:["Integrated AM and securities services offering","Digital assets custody and blockchain infrastructure","AI-augmented investment research platform","UK wealth platform build and distribution","Significant UK institutional and pension fund presence"],keyFacts:["#3 by brand strength among UK institutional investors","$35tn in assets under custody globally","Integrated investment management and securities services","Major London operations across Canary Wharf and the City"]},
+{id:8,name:"State Street",type:"Custodian / Servicer",typeClass:"type-servicer",ukHC:"~3,000",globalScale:"$44tn AUC/AUA",scores:{ukHC:4,transform:5,aiTech:5,reg:4,ma:3,privMkts:4},linkedThemes:[5,12,4,7,6],signals:["Alpha platform front-to-back modernisation","Expanded front-to-back outsourcing services","AI and data analytics capability investment","Operational resilience programme","Middle office transformation and automation"],keyFacts:["$44tn in assets under custody and administration","Alpha platform represents major multi-year tech transformation","Leading provider of front-to-back outsourcing","Significant UK institutional servicing presence"]},
+{id:9,name:"abrdn",type:"Asset Manager",typeClass:"type-am",ukHC:"~4,500",globalScale:"£511bn AUM",scores:{ukHC:5,transform:5,aiTech:4,reg:5,ma:4,privMkts:4},linkedThemes:[1,9,5,15,8],signals:["Brand simplification reverting to 'aberdeen'","Sharp reduction in annual outflows vs 2023","interactive investor platform integration","Technology stack consolidation programme","Adviser platform modernisation & digital CX"],keyFacts:["Year-end 2024 AUM approximately £511bn","Moving back toward 'aberdeen' branding in 2025","Significant reduction in outflows demonstrating stabilisation","interactive investor acquisition creates integrated wealth platform"]},
+{id:10,name:"Aviva Investors",type:"Asset Manager / Insurer",typeClass:"type-am",ukHC:"~3,000",globalScale:"£227bn AUM",scores:{ukHC:4,transform:4,aiTech:4,reg:5,ma:3,privMkts:5},linkedThemes:[2,17,6,11,12],signals:["Venture & Growth Capital LTAF launched (£150m seed)","DC private markets access via charge cap navigation","Operational resilience investment programme","Aviva Group platform integration","Consumer Duty outcomes monitoring framework"],keyFacts:["Launched Venture & Growth Capital LTAF Feb 2025","Initial £150m commitment from Aviva parent","FCA LTAF framework pioneer for DC pension access","Exploring LTAF expansion beyond core pension channels"]},
+{id:11,name:"Northern Trust",type:"Custodian / Servicer",typeClass:"type-servicer",ukHC:"~2,500",globalScale:"$16tn+ AUC/AUA",scores:{ukHC:4,transform:4,aiTech:4,reg:4,ma:3,privMkts:4},linkedThemes:[12,5,7,4],signals:["Whole-of-office outsourcing strategy expansion","Data & analytics platform enhancement","Front-office technology partnership model","UK institutional servicing footprint growth"],keyFacts:["$16tn+ in assets under custody and administration","London office at 50 Bank Street, Canary Wharf","Pioneering 'Custodian 3.0' model of strategic partnership","Strong UK institutional and pension fund client base"]},
+{id:12,name:"SS&C Technologies",type:"Fund Admin / Technology",typeClass:"type-admin",ukHC:"~2,000",globalScale:"$2tn+ AUA",scores:{ukHC:4,transform:4,aiTech:5,reg:3,ma:5,privMkts:4},linkedThemes:[9,5,2,12],signals:["World's largest fund administrator continuous platform build","Ongoing acquisition integration programme (50+ acquisitions)","Geneva platform modernisation","UK alternatives servicing growth","Record Q4 and full-year 2025 financial results"],keyFacts:["27,000+ employees in 35 countries","Largest independent hedge fund and PE administrator","Over $2tn in assets under administration","Serves 20,000+ financial services organisations globally"]},
+{id:13,name:"Citi (Securities Services)",type:"Custodian / Servicer",typeClass:"type-servicer",ukHC:"~7,000",globalScale:"$27tn AUC",scores:{ukHC:5,transform:4,aiTech:4,reg:4,ma:4,privMkts:3},linkedThemes:[5,6,4,12,7],signals:["Direct custody & clearing UK franchise","AI and data platform builds","Operational resilience investment programme","Cross-border regulatory compliance modernisation","Sold Citi Trust fiduciary business to JTC ($80m)"],keyFacts:["$27tn in assets under custody globally","Major Canary Wharf operations","Divesting non-core businesses to focus on institutional franchise","Significant UK institutional and fund servicing presence"]},
+{id:14,name:"Columbia Threadneedle",type:"Asset Manager",typeClass:"type-am",ukHC:"~1,800",globalScale:"£505bn AUM",scores:{ukHC:4,transform:4,aiTech:3,reg:4,ma:3,privMkts:3},linkedThemes:[1,6,8,13,15],signals:["Extensive fund mergers and closures programme (2024-25)","SDR sustainability label adoption (Mar 2025)","Model portfolio distribution build","Ameriprise parent integration requirements","Adviser platform and digital distribution"],keyFacts:["Multiple fund mergers and closures across 2024-2025","Adopted FCA SDR sustainability labels effective March 2025","Owned by Ameriprise Financial","Focus on adviser-driven model portfolio distribution"]},
+{id:15,name:"Fidelity International",type:"Asset Manager",typeClass:"type-am",ukHC:"~3,000",globalScale:"£590bn AUM",scores:{ukHC:4,transform:4,aiTech:4,reg:4,ma:3,privMkts:4},linkedThemes:[5,15,4,2,11],signals:["Workplace pensions technology modernisation","Platform and digital experience overhaul","AI-enabled client servicing and operations","UK DC market expansion","Private markets access product development"],keyFacts:["Top 3 global asset manager by AUM","Major UK workplace pensions provider","Significant proprietary technology investment","Expanding private markets access for institutional and DC clients"]},
+{id:16,name:"Apex Group",type:"Fund Admin / Servicer",typeClass:"type-admin",ukHC:"~1,500",globalScale:"$3tn+ AUA",scores:{ukHC:3,transform:4,aiTech:4,reg:3,ma:5,privMkts:5},linkedThemes:[9,10,2,12,5],signals:["Aggressive acquisition-led growth (50+ offices globally)","LSEG blockchain-enabled distribution partnership (H1 2026)","Private markets fund servicing boom","Multi-jurisdiction integration complexity","Technology platform consolidation"],keyFacts:["Close to 5,000 employees across 50+ offices","Servicing nearly $3tn in AUA","LSEG partnership for digital fund distribution","Continuous M&A creating complex integration pipeline"]},
+{id:17,name:"BNP Paribas Securities Services",type:"Custodian / Servicer",typeClass:"type-servicer",ukHC:"~1,500",globalScale:"€14tn AUC",scores:{ukHC:3,transform:4,aiTech:4,reg:4,ma:4,privMkts:4},linkedThemes:[10,12,2,6,9],signals:["Europe's largest custodian — UK pensions servicing","ETF and private markets servicing growth","Tokenisation and digital asset infrastructure","CACEIS integration under Crédit Agricole completed","UK regulatory compliance modernisation"],keyFacts:["Fifth global custodian, first European by AUC","€14tn in assets under custody","Won European Custodian of the Year at AST awards","CACEIS now fully under Crédit Agricole ownership"]},
+{id:18,name:"Royal London AM",type:"Asset Manager / Mutual",typeClass:"type-am",ukHC:"~2,500",globalScale:"£173bn AUM",scores:{ukHC:4,transform:3,aiTech:3,reg:4,ma:2,privMkts:3},linkedThemes:[6,11,13,1,8],signals:["Record AUM driven by market growth","SDR Sustainability Focus label adoption","DC default investment evolution","Mutual ownership model creating transformation constraints","Need for partnerships to compete on breadth in private markets"],keyFacts:["Record AUM of £173bn in 2024 results","Mutual ownership structure","Adopted FCA SDR Sustainability Focus label","UK-focused with strong pensions and protection franchise"]},
+{id:19,name:"JTC Group",type:"Fund Admin / Corp Services",typeClass:"type-admin",ukHC:"~1,200",globalScale:"£500bn+ AUA",scores:{ukHC:3,transform:4,aiTech:3,reg:3,ma:5,privMkts:4},linkedThemes:[9,5,2,12],signals:["Citi Trust acquisition for $80m","Rapid M&A integration pipeline","Shared ownership culture (all employees are owners)","UK alternatives administration growth","Technology infrastructure scaling"],keyFacts:["All employees are shareholders in the business","Acquired Citi Trust fiduciary services ($80m)","83%+ of employees hold professional qualifications","Listed company with strong M&A track record"]},
+{id:20,name:"Waystone",type:"ManCo / Fund Services",typeClass:"type-manco",ukHC:"~800",globalScale:"£2tn+ AUA",scores:{ukHC:3,transform:4,aiTech:3,reg:4,ma:4,privMkts:4},linkedThemes:[6,2,20,12,13],signals:["Management company services expansion across Europe","Regulatory change advisory demand surge","Private markets structuring (ELTIF / LTAF vehicles)","Technology and operations modernisation","ESG compliance and SDR reporting services"],keyFacts:["Leading independent management company provider","£2tn+ in assets under administration","Strong position in ELTIF/LTAF structuring","Growing demand from managers outsourcing ManCo functions"]}
+];
+
+const DEMAND_SIGNALS=[
+{signal:"Operating Model Transformation",desc:"Restructuring front-to-back operating models to reduce cost-to-income ratios; EY forecasts margins declining without radical change",themes:[1,12,5],firms:[4,5,6,8,9],service:"Strategy, Operating Model Design, Change Management"},
+{signal:"AI & GenAI Implementation",desc:"73% of AM firms prioritising AI (PwC); firms building enterprise AI platforms; use cases across investment, operations, distribution",themes:[4,7],firms:[1,5,7,8,4],service:"AI Strategy, Data Engineering, Implementation, Governance"},
+{signal:"Private Markets / Semi-Liquid Build",desc:"Fastest growing segment (14% CAGR to 2028); LTAF/ELTIF frameworks enabling DC and retail access to alternatives",themes:[2,17],firms:[2,3,6,10,16,1],service:"Product Design, Fund Structuring, Operations, Distribution"},
+{signal:"Regulatory Compliance (SDR / Consumer Duty)",desc:"FCA 5-year strategy; SDR labels; Consumer Duty outcomes monitoring; operational resilience requirements",themes:[6,20,13],firms:[3,14,18,10,9],service:"Regulatory Change, Compliance, Data & Reporting"},
+{signal:"T+1 Settlement Readiness",desc:"UK/EU migration to T+1 settlement requiring significant operations and technology change across the value chain",themes:[5,12],firms:[5,8,4,13,11,7],service:"Process Redesign, Technology, Testing, Programme Management"},
+{signal:"M&A Integration & PMI",desc:"Wave of acquisitions across servicers and managers creating complex multi-year integration programmes",themes:[9],firms:[1,16,19,12,9,4],service:"Integration Planning, Technology Migration, PMO, Change"},
+{signal:"Platform & Technology Modernisation",desc:"Legacy tech no longer fit for purpose; McKinsey finds large-scale multi-year tech transformation programmes underway across sector",themes:[5,7],firms:[8,5,9,15,2],service:"Architecture, Cloud Migration, Vendor Selection, Delivery"},
+{signal:"ETF & Distribution Transformation",desc:"Active ETF launches; digital wealth platforms capturing 60% of new retail inflows; embedded distribution models emerging",themes:[8,15],firms:[3,6,1,14,15],service:"Distribution Strategy, Platform Build, Digital Transformation"},
+{signal:"Tokenisation & Digital Assets",desc:"UK testing blockchain-based sovereign bonds (DIGIT); HM Treasury appointing HSBC's tokenisation platform",themes:[10],firms:[4,5,3,7,17],service:"Digital Asset Strategy, DLT Implementation, Regulatory"},
+{signal:"Cost Optimisation & Outsourcing",desc:"Operating margins at lowest since 2008 (11.1 bps per Efama); firms actively seeking outsourcing and automation",themes:[1,12,8],firms:[6,9,14,18,11],service:"Cost Reduction, Outsourcing Advisory, Process Automation"}
+];
+
+const FIRM_WEIGHTS={ukHC:.20,transform:.20,aiTech:.15,reg:.10,ma:.10,privMkts:.10};
+const firmComp=f=>Object.entries(FIRM_WEIGHTS).reduce((s,[k,w])=>s+(f.scores[k]||0)*w,0)+(f.scores.ukHC||0)*.15;
+const pill=v=>`<span class="pill pill-${v}">${v}</span>`;
+
+function renderFirms(){
+  const sorted=[...FIRMS_DATA].sort((a,b)=>firmComp(b)-firmComp(a));
+  let h=`<p class="hint">Click row to expand demand signals · Click → to open firm detail with linked themes</p>`;
+  h+=`<div class="table-wrap"><table><thead><tr style="background:var(--grey50)">`;
+  h+=`<th style="width:32px">#</th><th style="min-width:160px">Firm</th><th style="width:120px">Type</th><th style="width:90px;text-align:center">UK HC</th><th style="width:110px;text-align:center">Global Scale</th>`;
+  const scoreCols=[{k:"ukHC",l:"UK HC",w:"20%"},{k:"transform",l:"Transform.",w:"20%"},{k:"aiTech",l:"AI & Tech",w:"15%"},{k:"reg",l:"Regulation",w:"10%"},{k:"ma",l:"M&A",w:"10%"},{k:"privMkts",l:"Priv. Mkts",w:"10%"}];
+  scoreCols.forEach(c=>{h+=`<th style="text-align:center;width:65px" title="${c.l} (${c.w})">${c.l}</th>`});
+  h+=`<th style="text-align:center;width:80px">Score</th><th style="width:32px"></th></tr></thead><tbody>`;
+  sorted.forEach((f,i)=>{
+    const isExp=state.firmExpanded===f.id;
+    const bg=isExp?"#F5EEFF":i%2===0?"var(--white)":"var(--grey50)";
+    h+=`<tr style="background:${bg}" onclick="toggleFirmExpand(${f.id})" onmouseenter="this.style.background=this.dataset.exp==='1'?'#F5EEFF':'#FAF5FF'" onmouseleave="this.style.background='${bg}'" data-exp="${isExp?1:0}">`;
+    h+=`<td style="color:var(--grey400);font-size:12px;font-weight:600">${i+1}</td>`;
+    h+=`<td style="font-weight:600;font-size:12px"><span style="border-left:3px solid ${PALETTE[f.id%PALETTE.length]};padding-left:8px">${f.name}</span>`;
+    if(isExp){
+      h+=`<div style="padding-left:11px;margin-top:8px">`;
+      h+=`<div style="font-size:10px;font-weight:600;color:var(--deepPurple);margin-bottom:4px">KEY DEMAND SIGNALS</div>`;
+      f.signals.forEach(s=>{h+=`<div style="font-size:11px;color:var(--grey600);margin-bottom:3px;padding-left:8px;border-left:2px solid var(--grey200)">• ${s}</div>`});
+      h+=`<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:3px">`;
+      f.linkedThemes.forEach(tid=>{
+        const theme=DATA.themes.find(t=>t.id===tid);
+        if(theme) h+=`<span class="theme-link" onclick="event.stopPropagation();showDetail(${tid})">${theme.short||theme.theme}</span>`;
+      });
+      h+=`</div></div>`;
+    }
+    h+=`</td>`;
+    h+=`<td><span class="${f.typeClass} type-pill">${f.type}</span></td>`;
+    h+=`<td style="text-align:center;font-size:11px;font-weight:500">${f.ukHC}</td>`;
+    h+=`<td style="text-align:center;font-size:10px;font-weight:500;color:var(--grey600)">${f.globalScale}</td>`;
+    scoreCols.forEach(c=>{h+=`<td style="text-align:center">${pill(f.scores[c.k])}</td>`});
+    h+=`<td style="text-align:center"><span class="composite-badge">${firmComp(f).toFixed(2)}</span></td>`;
+    h+=`<td style="text-align:center"><button class="arrow-btn" onclick="event.stopPropagation();showFirmDetail(${f.id})">→</button></td>`;
+    h+=`</tr>`;
+  });
+  h+=`</tbody></table></div>`;
+  return h;
+}
+
+function renderFirmDetail(id){
+  const f=FIRMS_DATA.find(x=>x.id===id);if(!f)return"";
+  const sc=firmComp(f);
+  let h=`<button class="back-btn" onclick="hideFirmDetail()">← Back to Firms</button>`;
+  h+=`<div style="border-left:4px solid ${PALETTE[f.id%PALETTE.length]};padding-left:14px;margin-bottom:18px"><h2 style="font-size:18px;font-weight:700">${f.name}</h2><div style="display:flex;gap:8px;align-items:center;margin-top:4px"><span class="${f.typeClass} type-pill">${f.type}</span><span style="font-size:12px;color:var(--grey400)">${f.globalScale}</span><span style="font-size:12px;color:var(--grey400)">· UK: ${f.ukHC}</span></div></div>`;
+  h+=`<div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap">`;
+  const scoreCols=[{k:"ukHC",l:"UK Headcount"},{k:"transform",l:"Transformation"},{k:"aiTech",l:"AI & Tech"},{k:"reg",l:"Regulation"},{k:"ma",l:"M&A"},{k:"privMkts",l:"Priv. Markets"}];
+  scoreCols.forEach(c=>{h+=`<div class="firm-metric"><div class="fm-label">${c.l}</div>${pill(f.scores[c.k])}</div>`});
+  h+=`<div style="background:var(--black);border-radius:8px;padding:10px 14px;text-align:center"><div style="font-size:10px;color:rgba(255,255,255,.6);margin-bottom:2px">Composite</div><span style="color:#FFF;font-weight:700;font-size:16px">${sc.toFixed(2)}</span></div></div>`;
+  h+=`<div class="card card-purple"><h3>Key Facts</h3><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">`;
+  f.keyFacts.forEach(kf=>{h+=`<div style="font-size:11px;color:var(--grey600);padding:6px 10px;background:var(--grey50);border-radius:6px;border-left:3px solid var(--purple)">• ${kf}</div>`});
+  h+=`</div></div>`;
+  h+=`<div class="card card-teal"><h3>Consulting Demand Signals</h3>`;
+  f.signals.forEach(s=>{h+=`<div class="signal-row"><div class="signal-icon">▸</div><div style="flex:1"><div style="font-weight:600;font-size:12px">${s}</div></div></div>`});
+  h+=`</div>`;
+  h+=`<div class="card card-pink"><h3>Linked Themes from Analysis</h3><p style="font-size:11px;color:var(--grey400);margin-bottom:12px">These themes from the Scoring Matrix directly relate to this firm's transformation agenda.</p>`;
+  f.linkedThemes.forEach(tid=>{
+    const theme=DATA.themes.find(t=>t.id===tid);if(!theme)return;
+    h+=`<div style="display:flex;align-items:center;gap:10px;padding:10px;margin-bottom:6px;background:var(--grey50);border-radius:8px;cursor:pointer;border:1px solid var(--grey100);transition:all .15s" onclick="showDetail(${tid})" onmouseenter="this.style.borderColor='var(--purple)';this.style.background='#FAF5FF'" onmouseleave="this.style.borderColor='var(--grey100)';this.style.background='var(--grey50)'">`;
+    h+=`<span style="border-left:3px solid ${theme.color};padding-left:8px;font-weight:600;font-size:12px;flex:1">${theme.theme}</span>`;
+    h+=`<span style="font-size:10px;color:var(--grey400);margin-right:8px">${theme.segment}</span>`;
+    h+=`${totalBadge(theme.total)}`;
+    h+=`<span style="color:var(--purple);font-weight:700">→</span></div>`;
+  });
+  h+=`</div>`;
+  const relevantSignals=DEMAND_SIGNALS.filter(ds=>ds.firms.includes(f.id));
+  if(relevantSignals.length){
+    h+=`<div class="card card-purple"><h3>Macro Demand Context</h3><p style="font-size:11px;color:var(--grey400);margin-bottom:12px">Industry-level demand signals where this firm is a primary target.</p>`;
+    relevantSignals.forEach(ds=>{
+      h+=`<div style="padding:10px;margin-bottom:8px;background:var(--grey50);border-radius:8px;border:1px solid var(--grey100)">`;
+      h+=`<div style="font-weight:600;font-size:12px;color:var(--deepPurple);margin-bottom:4px">${ds.signal}</div>`;
+      h+=`<p style="font-size:11px;color:var(--grey600);margin-bottom:6px">${ds.desc}</p>`;
+      h+=`<div style="display:flex;gap:4px;flex-wrap:wrap">`;
+      ds.themes.forEach(tid=>{const theme=DATA.themes.find(t=>t.id===tid);if(theme)h+=`<span class="theme-link" onclick="showDetail(${tid})">${theme.short||theme.theme}</span>`});
+      h+=`</div><div style="margin-top:6px;font-size:10px;color:var(--grey400)"><b>Service type:</b> ${ds.service}</div></div>`;
+    });
+    h+=`</div>`;
+  }
+  return h;
+}
+
+function renderSignals(){
+  let h=`<p class="hint">Each demand signal is mapped to relevant themes and target firms</p>`;
+  DEMAND_SIGNALS.forEach((ds,i)=>{
+    h+=`<div class="card" style="border-left:4px solid ${PALETTE[i%PALETTE.length]}">`;
+    h+=`<div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px"><h3 style="font-size:13px;font-weight:700;color:var(--deepPurple)">${ds.signal}</h3><span style="font-size:10px;background:var(--grey50);padding:3px 10px;border-radius:10px;color:var(--grey600);white-space:nowrap">${ds.service}</span></div>`;
+    h+=`<p style="font-size:12px;color:var(--grey600);margin-bottom:10px;line-height:1.5">${ds.desc}</p>`;
+    h+=`<div style="display:flex;gap:20px;flex-wrap:wrap">`;
+    h+=`<div style="flex:1;min-width:200px"><div style="font-size:10px;font-weight:600;color:var(--grey400);margin-bottom:4px;text-transform:uppercase">Linked Themes</div><div style="display:flex;flex-wrap:wrap;gap:3px">`;
+    ds.themes.forEach(tid=>{const theme=DATA.themes.find(t=>t.id===tid);if(theme) h+=`<span class="theme-link" onclick="showDetail(${tid})">${theme.short||theme.theme}</span>`});
+    h+=`</div></div>`;
+    h+=`<div style="flex:1;min-width:200px"><div style="font-size:10px;font-weight:600;color:var(--grey400);margin-bottom:4px;text-transform:uppercase">Primary Target Firms</div><div style="display:flex;flex-wrap:wrap;gap:3px">`;
+    ds.firms.forEach(fid=>{const firm=FIRMS_DATA.find(f=>f.id===fid);if(firm) h+=`<span class="theme-link" style="background:#E0F7FA;color:#00796B" onclick="showFirmDetail(${fid})">${firm.name}</span>`});
+    h+=`</div></div></div></div>`;
+  });
+  return h;
+}
+
+loadData();
+</script>
+</body>
+</html>

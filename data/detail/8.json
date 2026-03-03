@@ -1,0 +1,317 @@
+{
+  "thesis": "The UK asset management industry is undergoing severe structural disruption as the secular migration of capital from active to passive strategies drives aggressive fee compression and a 'race to the bottom' in pricing. Passive vehicles now capture 39.0% of global AUM following a 6.1% year-over-year increase, while traditional active funds suffer persistent net outflows — UK active equity outflows reached -£23.3bn YTD 2025, ten times 2024 levels. Active managers face relentless margin erosion, with Man Group's net management fee declining from 63bps to 56bps and the industry experiencing structural compression of 1–2bps per year. The Nuveen–Schroders £9.9bn deal underscores the extreme pressure for scale, as no UK-listed asset manager possesses the ~$2 trillion needed for genuine global competitiveness.",
+  "lifecycle": {
+    "stage": "Entrenched",
+    "agendaTime": "5+ years (dominated strategic planning for well over a decade)",
+    "catalyst": "Extended bull markets favouring low-cost momentum-based passive vehicles, combined with FCA Platform Market Study demanding value-for-money transparency, reducing price complexity, and forcing unbundling of advice, platform, and investment management charges.",
+    "recentChange": "Core DFM/MPS fees stabilising (Tatton notes compression has 'abated' at 15bps). However, D2C platform fee wars intensifying (HL cutting 45→35bps). AI-driven disruption threatening advisory fee pool. Renewed interest in active due to extreme index concentration risks (top 10 S&P 500 stocks at ~32%, 30-year high). Active ETFs capturing 37% of total ETF flows in 2024."
+  },
+  "drivers": [
+    {
+      "name": "Secular Shift to Passive & Scale-Driven Mix Shifts",
+      "impact": "1–1.5bps annual net management fee margin compression. Rathbones yield fell 1.4bps to 51.8bps. Passive now 39% of global AUM (+6.1% YoY). Ninety One confirms ~1bps/year persistent fee compression.",
+      "source": "Willis Towers Watson, Rathbones Group, Ninety One, Zeus Capital",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Regulatory Scrutiny & Consumer Duty",
+      "impact": "FCA Consumer Duty embedded stringent 'fair value' requirements. Pressure to minimise 'double fees' driving structural outflows from UK collective investment vehicles. Cost efficiency now mandatory primary screening metric for advisers.",
+      "source": "FCA, Zeus Capital",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Wealth Management Consolidation & MPS Adoption",
+      "impact": ">50% of UK advisers now use on-platform DFM MPS. Average upfront fees fell 4bps (108→104bps) for £500k portfolio at Quilter. Tatton standardising fees at disruptive 15bps.",
+      "source": "Zeus Capital, Quilter",
+      "trend": "Stable"
+    },
+    {
+      "name": "Extreme Equity Market Concentration",
+      "impact": "Only 7% of US large-cap active equity funds outperformed passive peers over decade to 2024. Top 10 S&P 500 stocks at ~32% of index (30-year high). Top 3 passive providers hold >14% of largest individual stock constituents.",
+      "source": "Morningstar, State Street, Bernstein, HSBC",
+      "trend": "Stable"
+    },
+    {
+      "name": "UK DB Pension De-Risking",
+      "impact": "Record £26bn withdrawn from London-listed equities in 2025 YTD. 355bps increase in long-dated gilt yields accelerating scheme de-risking. Capital moving from higher-margin growth equity to low-margin matching/passive solutions.",
+      "source": "Kepler Cheuvreux, RBC Capital Markets",
+      "trend": "Accelerating"
+    }
+  ],
+  "barriers": [
+    {
+      "name": "Structural Limits to Passive Capacity & Index Concentration",
+      "cost": "Top 10 S&P 500 stocks at ~32% (30-year high). Passive AUM now >55% of total market. Top 3 passive providers hold >14% of largest stocks. Creates 'free-rider' problem — markets lose fundamental efficiency, capital allocation distorted. 'Inelastic market' amplifies momentum and creates systemic fragilities.",
+      "affected": "Institutional asset owners, Pension funds, Passive strategy sponsors",
+      "trend": "Growing"
+    },
+    {
+      "name": "Shift to Private Markets & Illiquid Asset Classes",
+      "cost": "Private markets growing at 12% CAGR since 2007. Alternatives projected to account for 55% of global AM revenues by 2027. Higher fees and longer lock-ups shield revenues from fee compression. Passive replication inherently difficult in private markets.",
+      "affected": "Traditional active managers, Boutique AMs, Wealth platforms",
+      "trend": "Growing"
+    },
+    {
+      "name": "ESG Integration & Anti-Greenwashing Regulations",
+      "cost": "DMCC Act 2024 enables fines up to 10% of global turnover for greenwashing. 76% of net flows into European ESG funds directed to actively managed strategies. Active ESG fee rates ~5.2x higher than broad passive fees. FCA SDR threatens operational viability of passive ESG strategies.",
+      "affected": "Passive ETF sponsors, Compliance teams, FCA",
+      "trend": "Growing"
+    },
+    {
+      "name": "Emergence of Active ETFs & Liquid Alternatives",
+      "cost": "Active ETFs captured 37% of total ETF flows in 2024. Blend tradability/cost-efficiency of passive wrappers with discretionary alpha generation. Allow active managers to offer competitive fees while preserving margins above zero-bound passive pricing.",
+      "affected": "Asset managers, Distributors, Retail investors",
+      "trend": "Growing"
+    }
+  ],
+  "stakeholders": {
+    "assetManagers": "Traditional active managers at epicentre of crisis — structural outflows, intense price competition, fixed-cost burdens. Liontrust overhauled front-to-back infrastructure (BlackRock Aladdin, BNY trading, Broadridge). Invesco expanded ETF/passive lineup (~$30bn in active capabilities via passive structures) plus private market partnerships with Barings and LGT. Industry 'barbelling' — massive growth in cheap beta and multi-asset ETFs on one end, higher-fee alternatives on other, traditional active core hollowed out.",
+    "wealthPlatforms": "Intense downstream pressure as retail clients and regulators demand lower total costs. HL cut ongoing charges 45→35bps for investments up to £250k. AJ Bell well-positioned at 25bps but exposed to cash balance scrutiny. Tatton standardising MPS at 15bps. Transact platform yield fell from 33.2bps (FY16) to 22.4bps (FY24) — 32% long-term drop.",
+    "insurersPensions": "Driving institutional shifts that precipitate active fee compression through structural de-risking. M&G built £74bn private markets franchise to service internal life insurance capital. DB schemes systematically reducing equity exposure post-funding improvement. Record £26bn withdrawn from London-listed equities in 2025. PRT market creating intense competition among Aviva and L&G.",
+    "regulators": "FCA acting as primary catalyst for cost/transparency via Consumer Duty — firms must justify total cost of ownership. FCA 'Dear CEO' letter initiating multi-firm MPS review under Consumer Duty. BoE signalling scrutiny of life insurer–private credit interconnectedness. FCA Targeted Support regime rolling out 2026–2027 providing D2C platforms new regulatory pathways.",
+    "techVendors": "Undisputed beneficiaries of fee squeeze. State Street expanded Alpha platform and acquired CF Global Trading for multi-asset outsourced trading. 'Open season' for investment management workflow tech — BlackRock (Aladdin), State Street (Charles River), SimCorp/Deutsche Börse competing to become centralised buy-side operating system. Cloud-based vendors like Clearwater Analytics replacing legacy manual processes.",
+    "consulting": "Highly lucrative pipeline for specialised advisory. Sionic Advisors seeing high demand for global outsourced operating model design and vendor rationalisation. Heavily engaged in vendor selection/implementation (e.g. Aladdin integration) and change management for outsourcing entire departments. Era of generalist consultant waning — clients demand proven, specialised asset-class expertise."
+  },
+  "competitive": {
+    "leaders": [
+      {
+        "name": "AJ Bell",
+        "edge": "Low-cost D2C and adviser platform capturing structural DB-to-DC shift. Highly scalable infrastructure benefiting from long-term asset accumulation, insulated from stock-picking risks."
+      },
+      {
+        "name": "Tatton Asset Management",
+        "edge": "Dominating on-platform MPS sector at disruptive 15bps. Consistently redirecting client assets from underperforming active funds to centralised scalable solutions."
+      },
+      {
+        "name": "ICG (Intermediate Capital Group)",
+        "edge": "Exploiting structural rotation into high-yielding private markets. Alternative management fees insulated from public market volatility and sudden outflow risks. Well-underpinned mid-to-high single-digit revenue growth."
+      },
+      {
+        "name": "Polar Capital",
+        "edge": "Avoiding commoditised core equity markets. Specialised thematic strategies (Technology, Healthcare, Financials) command pricing power and prove more resilient to passive substitution."
+      }
+    ],
+    "laggards": [
+      {
+        "name": "Liontrust",
+        "reason": "Textbook example of traditional active caught in squeeze. Heavily exposed to out-of-favour UK equities/mid-cap growth. £18.2bn cumulative net outflows FY22–H1 FY26. Adjusted profit margin expected to collapse from 41.7% (FY22) to 11.4% (FY29)."
+      },
+      {
+        "name": "GAM",
+        "reason": "Extreme cautionary case. AUM plummeted from CHF 84.4bn (2017) to CHF 12.7bn (H1 2025). Demonstrates even severe cost-cutting insufficient once scale is lost."
+      },
+      {
+        "name": "Ninety One",
+        "reason": "Mid-sized traditional active without passive or notable alternatives offering. Highly exposed to asset owners shifting to index funds. -£9.6bn net outflows since start FY23 (35% of opening regional AUM). Anaemic organic flow outlook."
+      }
+    ],
+    "whiteSpace": "DB Scheme 'Run-On' solutions — improved funding allows schemes to invest surplus higher up risk spectrum beyond standard liability-matching. 'Plug-and-Play' private market capabilities for listed traditional AMs lacking organic infrastructure (e.g. Foresight Group offering energy transition/SME PE). JV portfolio solutions bridging traditional distribution and private asset origination (Erste AM, BBVA AM, Perpetual partnerships).",
+    "deals": "Nuveen acquires Schroders £9.9bn/$13.4bn (Feb 2026). NatWest acquires Evelyn Partners £2.7bn (Feb 2026). EQT acquires Coller Capital £2.8bn (Jan 2026). Permira/CPP acquire JTC £2.3bn (Aug 2025). Fidelity European Trust acquires Henderson European Trust £642m (Jun 2025, closed Sep 2025). Grant Thornton UK majority acquired by Cinven £1.5bn (Nov 2024, closed Apr 2025). Pollen Street Capital acquires Mattioli Woods £418m (Mar 2024, closed Sep 2024). BlackRock trust merger to cut fees to 50bps (Feb 2026)."
+  },
+  "timeframe": {
+    "nearTerm": "Defensive fee restructuring underway — Pantheon cutting to flat 1% NAV (Jun 2026, ~19% reduction). Schroders gathered >$1bn in active UCITS ETFs in 4 months, pipeline of further launches. AIFMD II transposition by Apr 2026 increasing compliance costs for cross-border managers. UK listing/prospectus reforms expected 2026. FCA Consumer Duty MPS reviews intensifying.",
+    "mediumTerm": "Schroders executing £150m annualised net cost savings by end-2027. Perpetual targeting $70–80m annualised savings by FY27. Schroders targeting £20bn cumulative net new private markets business over 3 years. FCA Targeted Support regime rolling out 2026–2027. T+1 settlement (Oct 2027) adding operational pressure. Industry passes critical inflection requiring deep structural cost reduction and permanent asset mix shift to private markets.",
+    "longTerm": "Extreme consolidation and polarised 'barbell' market structure. $6–10.5tn global capital reallocation over 5 years. Passive and alternatives compounding at 10% and 9% annually vs 5% for traditional active (2024–2029). Minimum $2–2.2tn scale required for top 10 global player — independent survival highly binary for mid-sized UK firms. Traditional active managers without distinct scale or specialised alternatives face structural obsolescence."
+  },
+  "news": [
+    {
+      "date": "Feb 2026",
+      "headline": "Nuveen agrees to acquire Schroders for £9.9bn ($13.4bn) — transformative scale deal",
+      "sourceType": "M&A Announcement",
+      "significance": "Largest UK AM deal ever — underscores extreme pressure for scale to offset margin compression."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "NatWest acquires Evelyn Partners for £2.7bn enterprise value",
+      "sourceType": "M&A Announcement",
+      "significance": "Major bank expanding into higher-margin wealth management to combat financial service fee pressures."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "BlackRock proposes merger of Smaller Companies Trust and Throgmorton Trust — fees cut to 50bps",
+      "sourceType": "Press Release",
+      "significance": "Explicit fee-reduction-driven trust consolidation — lowest ongoing charges among peers."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Man Group reports net management fee margin decline from 63bps to 56bps",
+      "sourceType": "Annual Report",
+      "significance": "Sharp margin compression from negative mix-shift as inflows directed to lower-margin systematic strategies."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "Hargreaves Lansdown cuts ongoing charges from 45bps to 35bps for investments up to £250k",
+      "sourceType": "Broker Research (Jefferies)",
+      "significance": "D2C platform fee war escalation — established incumbent forced to lower costs to stem outflows."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "EQT signs definitive agreement to acquire Coller Capital for £2.8bn",
+      "sourceType": "M&A Announcement",
+      "significance": "Strategic imperative to acquire private market capabilities replacing revenue lost to public equity fee erosion."
+    },
+    {
+      "date": "Nov 2025",
+      "headline": "FCA issues 'Dear CEO' letter initiating multi-firm MPS review under Consumer Duty",
+      "sourceType": "Broker Research (Zeus Capital)",
+      "significance": "Regulatory intervention caps ability to extract hidden margins — MPS managers must prove proportionate charges."
+    },
+    {
+      "date": "Nov 2025",
+      "headline": "Ninety One confirms persistent ~1bps/year structural fee compression at H1 2026 earnings",
+      "sourceType": "Earnings Call",
+      "significance": "Confirms industry-wide margin drag exacerbated by existing clients negotiating lower rates at scale."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "Liontrust reports £1.2bn net outflows in single quarter across wealth/adviser/retail clients",
+      "sourceType": "Trading Update",
+      "significance": "Acute vulnerability of traditional active managers lacking scale in out-of-favour core equity strategies."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "BlackRock Greater Europe Trust implements reduced tiered management fee (0.525% for >£1bn)",
+      "sourceType": "Press Release",
+      "significance": "Relentless institutional demand to minimise ongoing charges and maximise net returns."
+    },
+    {
+      "date": "Aug 2025",
+      "headline": "Permira/CPP agree to acquire JTC for £2.3bn",
+      "sourceType": "M&A Announcement",
+      "significance": "PE capitalising on AM industry need to outsource middle-office and fund administration to strip fixed costs."
+    },
+    {
+      "date": "Jul 2025",
+      "headline": "Man Group reports fee margin drop to 55bps at half-year (from 63bps prior year)",
+      "sourceType": "Earnings Report",
+      "significance": "Demonstrates even top-tier alternatives manager not immune to mix-shift driven margin erosion."
+    }
+  ],
+  "dataPoints": [
+    {
+      "metric": "Passive Share of Global AUM",
+      "value": "39.0% (+6.1% YoY)",
+      "source": "Willis Towers Watson",
+      "date": "Nov 2025"
+    },
+    {
+      "metric": "Passive vs Active AUM Split",
+      "value": "Passive now >55% of total market",
+      "source": "HSBC Global Investment Research",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "Industry Active Fee Compression",
+      "value": "1–2bps per annum",
+      "source": "Deutsche Bank Research",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Man Group Net Management Fee Margin",
+      "value": "56bps (down from 63bps FY24)",
+      "source": "Man Group PLC",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Invesco Net Revenue Yield",
+      "value": "23.0bps (down from 25.4bps)",
+      "source": "Invesco Ltd",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Rathbones Fee Income Yield",
+      "value": "51.8bps (-1.4bps YoY)",
+      "source": "Rathbones Group",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Transact Platform Revenue Margin",
+      "value": "22.4bps (down from 33.2bps in FY16, -32%)",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "UK Active Equity Fund Outflows",
+      "value": "-£23.3bn YTD 2025 (10x 2024)",
+      "source": "Auerbach Grayson",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "Ninety One UK Regional Outflows",
+      "value": "-£9.6bn since FY23 start (35% of opening AUM)",
+      "source": "Deutsche Bank Research",
+      "date": "Nov 2025"
+    },
+    {
+      "metric": "Liontrust Adjusted PBT Margin Trajectory",
+      "value": "41.7% (FY22) → 30.6% (FY25) → 11.4% (FY29E)",
+      "source": "Deutsche Bank Research",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Active ETF Flow Share",
+      "value": "37% of total ETF flows in 2024",
+      "source": "Perpetual Ltd",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "DFM MPS Average Industry Fees",
+      "value": "~54bps (stabilising)",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "S&P 500 Top 10 Concentration",
+      "value": "~32% of index (30-year high)",
+      "source": "RBC Capital Markets",
+      "date": "Jan 2025"
+    },
+    {
+      "metric": "US Large-Cap Active Outperformance Rate (10yr)",
+      "value": "Only 7%",
+      "source": "Morningstar",
+      "date": "2024"
+    },
+    {
+      "metric": "Alternatives Share of Global AM Revenue (projected)",
+      "value": "55% by 2027",
+      "source": "Schroders",
+      "date": "Mar 2025"
+    },
+    {
+      "metric": "Minimum Scale for Top 10 Global AM",
+      "value": "~$2.0–2.2 Trillion",
+      "source": "Deutsche Bank / Kepler Cheuvreux",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Nuveen–Schroders Deal Value",
+      "value": "£9.9bn ($13.4bn)",
+      "source": "FactSet M&A Screener",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "UK DB Pension Equity Withdrawals (2025 YTD)",
+      "value": "-£26 Billion",
+      "source": "Kepler Cheuvreux",
+      "date": "Dec 2025"
+    }
+  ],
+  "consulting": {
+    "gaps": "Reliance on legacy software and manual processes preventing efficient scaling. Pronounced talent/infrastructure deficit in data architecture — legacy systems silo data and are unready for AI. Significant capability gaps navigating complex regulatory, distribution, and operational requirements of illiquid private market structures. Era of generalist consultant waning — institutional clients demand proven specialised asset-class expertise.",
+    "propositions": [
+      "Target Operating Model (TOM) Redesign & Outsourcing",
+      "Digital Transformation & AI Implementation",
+      "Post-Merger Integration (PMI)",
+      "Private Markets Expansion Strategy (LTAF structuring, distribution)"
+    ],
+    "segments": [
+      "Technology & Operations",
+      "Change Management",
+      "Strategy & Restructuring",
+      "Risk & Compliance"
+    ],
+    "feePool": "Traditional broad-based retainers compressing — clients shifting to specific ad-hoc projects. Strong pipeline for large-scale multi-year tech implementations and managed services. Clients explicitly demanding consulting firms use AI within their own delivery to compress timelines and pass on cost arbitrage. 'Services-as-Software' model emerging.",
+    "talent": "Proven specialised asset-class expertise (private credit, emerging markets, infrastructure) over generalists. Domain experts deeply embedded in wealth/AM sector who can architect specific use cases. Technology specialists with AI, ML pipeline, and cloud integration capabilities. Change management leaders for outsourcing entire departments."
+  }
+}

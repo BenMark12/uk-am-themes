@@ -1,0 +1,296 @@
+{
+  "thesis": "The UK asset management industry is at a structural inflection point as private markets access is democratised for retail and defined contribution investors, unlocking a £3.3 trillion domestic liquid wealth pool growing at 7% CAGR through 2030. Regulatory catalysts — the LTAF regime, ISA eligibility from April 2026, and the Mansion House Accord committing 17 major pension providers to 10% private market allocations — are converting what was a niche institutional capability into a mainstream distribution imperative. European retail allocations to private capital are forecast to triple from €1 trillion to €3.3 trillion by 2030, with semi-liquid and evergreen vehicles projected to surpass $1 trillion in AUM by 2029. The competitive battleground is shifting from investment performance alone to distribution access, product structuring scale, and operational infrastructure — forcing rapid convergence between alternative managers, traditional platforms, and wealth distributors. PwC projects private market revenues will reach $432.2 billion globally by 2030, representing more than half of all asset management industry revenue, making this the single most consequential revenue reallocation theme in a generation.",
+  "lifecycle": {
+    "stage": "Inflecting",
+    "agendaTime": "3–5 years",
+    "catalyst": "The UK Treasury's 'Patient Capital Review' (2016–2017) explored channelling long-term DC pension capital into domestic startups and infrastructure, but strategic urgency truly accelerated in 2021 when the LTAF regime officially came into existence.",
+    "recentChange": "Multiple accelerants in the last 12 months: LTAFs becoming ISA-eligible from April 2026; the Mansion House Accord and UK Pension Schemes Bill committing major providers to 10% private market allocations by 2030; FCA/HM Treasury proposals to streamline the UK AIFMD framework; and the EU ELTIF 2.0 framework going live, with marketed ELTIFs surging from 21 in 2023 to 87 in 2025. Decelerators include the Greenman ELTIF suspension highlighting liquidity risks, intensified FCA Consumer Duty reviews on wealth platforms, and a constrained exit environment extending hold periods."
+  },
+  "drivers": [
+    {
+      "name": "DC Pension Consolidation & Mansion House Reforms",
+      "impact": "The Mansion House Accord commits 17 of the UK's largest pension providers to allocate at least 10% of DC default funds to private markets by 2030, unlocking up to £50 billion. The broader UK DC market is projected to nearly double to £1.4 trillion by 2033. Legal & General has already accumulated £1.6 billion in its Private Markets Access Fund targeting DC members.",
+      "source": "Legal & General Group PLC earnings call; British Business Bank press release",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Regulatory Enablers (ELTIF 2.0 & UK LTAF Regime)",
+      "impact": "The ELTIF 2.0 framework (live January 2024) drove marketed ELTIFs from 21 in 2023 to 87 in 2025 by lowering minimum investment hurdles. In the UK, Aviva reached £2.2 billion in LTAF AUM across multiple funds by end-2024. LTAF ISA eligibility from April 2026 opens a direct-to-consumer channel.",
+      "source": "ESMA; Aviva PLC annual report; Preqin",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Proliferation of Semi-Liquid & Evergreen Vehicles",
+      "impact": "Global evergreen and interval fund AUM reached $427 billion at end-2024, projected to surpass $1 trillion by 2029. A record 123 evergreen funds launched globally in 2025, a 140% increase from 2020. 56% of institutional investors expect semi-liquid vehicles to drive at least half of all private market flows within 1–2 years.",
+      "source": "HarbourVest Partners; State Street Corporation survey; Preqin",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "European Wealth Expansion & Structural Under-Allocation",
+      "impact": "European retail allocations to private capital are forecast to triple from approximately €1 trillion to €3.3 trillion by 2030. Individual investors currently allocate less than 5% to alternatives versus 20–25% for institutional portfolios, representing a massive structural gap.",
+      "source": "Deloitte (via Sutherland); GCM Grosvenor Inc. 10-K",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Strategic Convergence of Asset Managers & Wealth Platforms",
+      "impact": "50% of asset managers cite convergence with wealth managers and FinTech platforms as the single most significant revenue growth factor through 2030. Schroders partnered with Hargreaves Lansdown to offer evergreen funds into the £500 billion UK SIPP market.",
+      "source": "PwC UK; Schroders PLC analyst/investor day transcript",
+      "trend": "Accelerating"
+    }
+  ],
+  "barriers": [
+    {
+      "name": "Liquidity Mismatches & Gating Risks",
+      "cost": "LTAFs require internal liquidity buffers creating cash drag on performance. 39% of financial advisers cite limited liquidity as a primary challenge for clients with under $1 million in investable assets. The Greenman ELTIF suspension demonstrated real-world gating risks during stressed conditions.",
+      "affected": "Asset Managers, Retail Investors, Regulators (FCA), Wealth Platforms",
+      "trend": "Growing"
+    },
+    {
+      "name": "Heightened Regulatory Scrutiny & Consumer Duty Burdens",
+      "cost": "The FCA Consumer Duty imposes stringent requirements to prove good outcomes on suitability, price, and value — inherently difficult for higher-fee, opaque private market products. The transition from the legacy PRIIPs framework to the new CCI regime introduces substantial operational complexity and increased compliance costs.",
+      "affected": "Asset Managers, Wealth Platforms & Advisers, Regulators (FCA)",
+      "trend": "Growing"
+    },
+    {
+      "name": "Operational Frictions & Adviser Integration Challenges",
+      "cost": "50% of advisers cite high investment minimums as a critical roadblock; 50% highlight severe lack of investor education; 48% point to lack of transparency and operational ease of use. The UK fund distribution ecosystem is built around a daily-dealt model, creating immense friction when mapping illiquid assets onto legacy wealth platforms.",
+      "affected": "Wealth Platforms & Advisers, Technology Vendors & System Integrators, Asset Managers",
+      "trend": "Stable"
+    },
+    {
+      "name": "Structural Setup Costs & Margin Pressures",
+      "cost": "Bespoke semi-liquid structures such as LTAFs are extremely expensive to set up and administer, predominantly utilised by the largest players like Schroders or BlackRock. Consolidating distribution channels are forcing managers into more expensive revenue-sharing agreements to secure shelf space, with UK platform average fee rates below 25 bps.",
+      "affected": "Asset Managers (particularly mid-sized and boutique), Wealth Platforms",
+      "trend": "Growing"
+    }
+  ],
+  "stakeholders": {
+    "assetManagers": "Asset managers view the retail wealth channel as the primary growth engine, offsetting declining institutional fundraising since the 2021 peak. Traditional managers lack proprietary private market origination capabilities while alternative managers lack retail distribution networks, driving convergence through partnerships. Legal & General launched its Private Markets Access Fund targeting DC savers with up to 40% allocation to UK assets, while Schroders Capital launched LTAFs under the Future Growth Capital umbrella. BlackRock partnered with Partners Group to launch a first-of-its-kind private markets SMA for wealth platforms. Creating retail-friendly products requires overcoming severe operational hurdles including managing liquidity sleeves, quarterly redemptions, and frequent illiquid asset pricing.",
+    "wealthPlatforms": "Wealth managers and IFAs are the critical distribution gatekeepers to the £3.3 trillion UK retail wealth pool, with client demand for diversification driving alternative asset integration. Advisers struggle with operational friction of non-daily priced assets on legacy platforms and face a significant education gap under the FCA Consumer Duty. Hargreaves Lansdown partnered with Schroders to become the first platform offering LTAFs within a SIPP wrapper. Quilter Cheviot announced a collaboration to embed KKR's evergreen private equity strategy into its discretionary model portfolios with suitability guardrails. Platforms are upgrading infrastructure to hold private assets within standard tax wrappers.",
+    "insurersPensions": "UK DC pension schemes are transitioning from liquid, low-cost public equities and bonds toward diversified portfolios including private capital, driven by government policy. Trustees must balance long-term returns with daily liquidity requirements as DC members can transfer pots at any time, while an entrenched fee-minimisation culture conflicts with higher private market management costs. Following the Mansion House Accord, 17 major pension providers committed to 10% DC default allocations to private markets by 2030. Mercer announced an initial £350 million commitment to a bespoke Schroders LTAF for its UK master trusts, while Aegon UK surpassed £1 billion in LTAF investments within its workplace default fund.",
+    "regulators": "UK regulators and policymakers are actively attempting to unlock domestic private capital to stimulate growth while maintaining post-Brexit global competitiveness. HM Treasury and the FCA implemented the LTAF regime and are advancing PISCES to provide secondary liquidity for private company shares. The Bank of England launched its second System-Wide Exploratory Scenario (SWES) exercise specifically to stress-test the resilience of the UK private markets ecosystem, highlighting concerns about interconnected private credit and equity markets during severe stress events. The FCA is advancing CCI regime implementation from April 2026 and introducing Targeted Support rules to broaden mass-market participation.",
+    "techVendors": "FinTechs and infrastructure providers serve as essential connective tissue enabling retailisation, solving the mechanical friction preventing illiquid assets from being sold at scale. Integrating private market data is highly complex due to its unstructured nature, lack of standardisation, and fragmented legacy systems. LSEG launched its Digital Markets Infrastructure platform powered by Microsoft Azure to facilitate tokenisation and distribution of private funds (September 2025). Northern Trust expanded depositary and fund administration services to support new semi-liquid vehicles such as Partners Group's inaugural LTAF. SMArtX deployed proprietary technology allowing wealth firms to integrate interval funds directly into Unified Managed Accounts alongside ETFs.",
+    "consulting": "Consultancies are heavily engaged by asset managers and wealth platforms to navigate rapid regulatory shifts and operational transformations. Firms must continuously evolve frameworks to keep pace with overlapping regulations — ELTIF 2.0, UK AIFMD changes, and FCA Consumer Duty — while sourcing scarce private market operations talent. Deloitte and KPMG are scaling valuation and risk management practices to help managers transition from subjective GP-led pricing to standardised independent methodologies demanded by retail regulators. Slaughter and May is advising institutions on structural implications of Solvency UK reforms and integrating private credit into retail-facing insurance and annuity portfolios."
+  },
+  "competitive": {
+    "leaders": [
+      {
+        "name": "Legal & General",
+        "edge": "L&G leverages its massive UK DC pension footprint to build a dominant position in democratised private assets, explicitly targeting £85 billion in private markets AUM by 2028. Its Private Markets Access Fund raised £1.6 billion in its first year targeting DC pension members, differentiating through proprietary asset management pipeline and vehicle innovation."
+      },
+      {
+        "name": "Schroders",
+        "edge": "Schroders capitalises on dual capabilities as asset manager and wealth manager (via Cazenove Capital and Benchmark), linking its £83 billion Schroders Capital private markets platform with its £126.8 billion wealth management distribution arm. The firm leads in UK LTAFs, launching a UK venture and growth LTAF backed by the British Business Bank, and recently partnered with Apollo to co-create hybrid public-private fixed income products."
+      },
+      {
+        "name": "Brookfield Asset Management",
+        "edge": "Brookfield is systematically building dedicated private wealth and DC teams, raising over $30 billion in 2025 alone from private wealth and insurance channels. The firm manages approximately $100 billion in its wealth solutions portfolio and is expanding inorganically into the UK retirement ecosystem through the acquisition of Just Group."
+      },
+      {
+        "name": "Blackstone",
+        "edge": "Blackstone dominates through sheer scale and product proliferation, particularly in private credit. The firm originated or placed $50 billion of credits for private investment-grade focused clients in 2025, operating an open-architecture model that resonates strongly with wealth managers and insurance channels seeking alternative yield."
+      }
+    ],
+    "laggards": [
+      {
+        "name": "Abrdn",
+        "edge": "Abrdn has struggled with the transition, reporting net nil flows in Wholesale Asset Management as clients adjust strategies toward alternative assets. The firm is heavily exposed to the challenging environment for traditional active public equities, facing intense cost and distribution pressures forcing European public market managers into defensive consolidation."
+      },
+      {
+        "name": "Rathbones Group",
+        "edge": "Despite scale in wealth management, Rathbones reported £0.7 billion in net outflows in its Asset Management segment during 2025. The firm has been hampered by integration complexities from legacy acquisitions and the tough broader UK environment, leaving it vulnerable as capital rotates into specialist private market vehicles."
+      }
+    ],
+    "whiteSpace": "Three significant strategic gaps remain unoccupied. First, digital infrastructure and tokenisation — the operational friction of dealing with illiquid assets creates white space for platforms bridging legacy wealth systems and alternative funds, though LSEG's DMI platform is an early mover. Second, private market data standardisation — allocators struggle to achieve total portfolio views because private market data lacks public equity-level standardisation, creating opportunity for data and reporting platforms. Third, SME and regional mid-market access — most democratised capital flows into global mega-cap buyout and infrastructure funds, leaving a persistent funding gap for regional UK smaller companies outside London, where firms like Mercia Asset Management see distinct opportunity.",
+    "deals": "Permira and CPPIB acquisition of JTC Plc (£2.3bn / $3.1bn, Aug–Nov 2025) — securing private wealth services operational plumbing; NatWest Group acquisition of Evelyn Partners (announced early 2026) — creating UK's leading combined private bank and wealth manager with £127bn combined AuMA; ICG and Amundi strategic distribution partnership (Nov 2025) — co-designing private market products for wealth investors, focusing on evergreen PE secondaries and private debt; Adams Street Partners and Titanbay partnership (Nov 2025) — outsourced infrastructure for wealth manager access to private market funds; Brookfield acquisition of Just Group (Aug 2025) — embedding private market capabilities into UK individual retirement and annuity ecosystem; Schroders and Apollo strategic partnership (Feb 2026) — co-creating hybrid public-private fixed income products targeting multi-billion-dollar annual flows; BlackRock and Partners Group private markets SMA launch for wealth platforms (Jan 2026)"
+  },
+  "timeframe": {
+    "nearTerm": "April 2026 brings the phased implementation of the FCA's Consumer Composite Investments (CCI) regime replacing PRIIPs, and LTAFs become ISA-eligible within Stocks and Shares ISAs. The FCA is expected to introduce new Targeted Support rules in spring 2026 to broaden mass-market retail investing participation. The Bank of England's SWES stress-testing of the UK private markets ecosystem will conclude evidence gathering in 2026 ahead of final reporting in early 2027. Asset managers are aggressively deploying capital into new retail vehicles — Schroders intends to be fully deployed in its revised private equity trust strategy by end-2026.",
+    "mediumTerm": "Between 2027 and 2029 the market will experience structural flow shifts as operational infrastructure catches up to product innovation. 56% of institutional investors expect semi-liquid retail-style vehicles to drive at least half of all private market flows within 1–2 years. By June 2027 the FCA CCI disclosure transitional arrangements end, forcing full compliance. October 2027 brings UK T+1 securities settlement, requiring parallel technology upgrades alongside illiquid asset integration. DC pension schemes will increasingly utilise LTAFs to consolidate capital toward unlisted equities, shifting competition from cost reduction to lifetime value and private market yield.",
+    "longTerm": "By 2030 the Mansion House Accord will see 17 major UK pension providers allocating at least 10% of DC defaults to private markets, with a minimum 5% targeting UK assets. European retail allocations to private capital are forecast to exceed €3.3 trillion. The UK DC pension market is expected to nearly double to £1.5 trillion by 2034, creating a massive recurring domestic flow mechanism. PwC projects global private market revenues will reach $432.2 billion by 2030, meaning alternative products will generate more than half of all asset management industry revenue — a fundamental restructuring of the industry's economics."
+  },
+  "news": [
+    {
+      "date": "Feb 2026",
+      "headline": "FCA and PRA publish consultation on securitisation framework overhaul",
+      "sourceType": "Press Release",
+      "significance": "Clarifies due diligence and credit-granting rules for private credit and asset-backed securities, providing greater regulatory certainty for institutional investors in the UK."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "NatWest Group announces acquisition of Evelyn Partners",
+      "sourceType": "Annual Report",
+      "significance": "Creates the UK's leading combined private bank and wealth management business with £127 billion combined AuMA, securing massive distribution capacity for retail investment products."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Schroders and Apollo launch strategic partnership for UK wealth market",
+      "sourceType": "Press Release",
+      "significance": "Firms will co-create hybrid public-private fixed income products targeting multi-billion-dollar annual flows across UK wealth and DC channels."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "M&G commits £1 billion to UK economy via private markets vehicles",
+      "sourceType": "Press Release",
+      "significance": "Highlights ongoing deployment of scale capital into illiquid domestic assets including infrastructure and affordable housing, designed to attract DC pension capital."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "BlackRock and Partners Group launch first-of-its-kind private markets SMA for wealth platforms",
+      "sourceType": "Press Release",
+      "significance": "Introduces a new separately managed account structure enabling wealth platforms to offer institutional-grade private market access at scale."
+    },
+    {
+      "date": "Dec 2025",
+      "headline": "Mercer commits initial £350 million to bespoke Schroders LTAF",
+      "sourceType": "Press Release",
+      "significance": "Provides tangible proof that Mansion House Accord commitments are translating into large-scale private market allocations for UK retirement savers."
+    },
+    {
+      "date": "Dec 2025",
+      "headline": "Quilter Cheviot and KKR introduce evergreen private markets solution",
+      "sourceType": "Press Release",
+      "significance": "Integrating KKR's evergreen PE strategy into discretionary model portfolios signals a breakthrough in bringing institutional-grade alternatives to mainstream UK wealth advisory."
+    },
+    {
+      "date": "Nov 2025",
+      "headline": "ICG and Amundi announce long-term strategic partnership for wealth investor products",
+      "sourceType": "Press Release",
+      "significance": "Combines ICG's private asset origination with Amundi's vast European retail distribution, initially targeting evergreen funds in PE secondaries and private debt."
+    },
+    {
+      "date": "Nov 2025",
+      "headline": "Titanbay and Adams Street announce private wealth solutions partnership",
+      "sourceType": "Press Release",
+      "significance": "Addresses operational friction of retailising private markets by providing scalable cross-border digital infrastructure for wealth managers and private banks."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "Euroclear and Aegon UK join forces to transform fund distribution",
+      "sourceType": "Press Release",
+      "significance": "Delivers an end-to-end funds distribution solution through Euroclear FundsPlace, simplifying the investment journey for UK advisers navigating complex alternative asset classes."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "StepStone Group partners with Aviva for UK pension savers",
+      "sourceType": "Press Release",
+      "significance": "Embeds StepStone's global private markets platform into Aviva's trust-based default strategy, accelerating illiquid asset integration into standard UK workplace pensions."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "LSEG launches Digital Markets Infrastructure (DMI) platform",
+      "sourceType": "Press Release",
+      "significance": "Uses blockchain for tokenisation and distribution of private funds, targeting the administrative bottlenecks that have historically limited retail access to alternative assets."
+    }
+  ],
+  "dataPoints": [
+    {
+      "metric": "UK Liquid Investable Wealth Pool",
+      "value": "£3.3 trillion (7% CAGR through 2030)",
+      "source": "St James's Place PLC annual report",
+      "date": "Mar 2025"
+    },
+    {
+      "metric": "Projected European Retail Allocations to Private Capital",
+      "value": "€3.3 trillion by 2030 (up from €1 trillion today)",
+      "source": "Deloitte (via Sutherland)",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Global Evergreen & Semi-Liquid Vehicle AUM",
+      "value": "$427 billion (projected >$1 trillion by 2029)",
+      "source": "HarbourVest Partners",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "Mansion House Accord DC Private Market Allocation Target",
+      "value": "10% of DC default funds by 2030 (unlocking up to £50 billion)",
+      "source": "British Business Bank press release",
+      "date": "May 2025"
+    },
+    {
+      "metric": "UK DC Pension Market Size (Projected)",
+      "value": "£1.4–1.5 trillion by 2033–2034",
+      "source": "Legal & General Group PLC",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "Individual Investor Allocation to Alternatives",
+      "value": "<5% (vs. 20–25% for institutions)",
+      "source": "GCM Grosvenor Inc.",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "Marketed ELTIFs",
+      "value": "87 in 2025 (up from 21 in 2023)",
+      "source": "Preqin",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Global Evergreen Fund Launches (2025)",
+      "value": "123 funds (140% increase from 2020)",
+      "source": "Preqin",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Wealth Professionals Currently Allocating to Private Markets",
+      "value": "97%",
+      "source": "Hamilton Lane",
+      "date": "Jan 2026"
+    },
+    {
+      "metric": "Total UK Private Markets Capitalisation",
+      "value": "$185 billion",
+      "source": "Cadwalader, Wickersham & Taft",
+      "date": "Q1 2025"
+    },
+    {
+      "metric": "UK Private Credit Outstanding Debt",
+      "value": "£59.5 billion (43% CAGR 2013–2024)",
+      "source": "Cadwalader, Wickersham & Taft",
+      "date": "2024"
+    },
+    {
+      "metric": "Projected Global Private Market Revenues by 2030",
+      "value": "$432.2 billion (>50% of total AM industry revenue)",
+      "source": "PwC UK",
+      "date": "Nov 2025"
+    },
+    {
+      "metric": "Mansion House Domestic Private Market Allocation Target",
+      "value": "5% of domestic capital",
+      "source": "Mercia Asset Management",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "UK DC Default Fund Statutory Fee Cap",
+      "value": "0.75% (excluding performance fees)",
+      "source": "Nomura Research Institute",
+      "date": "Dec 2025"
+    },
+    {
+      "metric": "UK Investment Platform Average Fee Rates",
+      "value": "<25 bps",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    }
+  ],
+  "consulting": {
+    "gaps": "Private market GPs have historically lagged in digital maturity, often relying on manual data processing and spreadsheets, creating a massive deficit in unstructured data management and consolidated portfolio views. Retail platforms and DC pension plans demand more frequent, transparent, and reliable NAV calculations than traditional private market funds provide, but managers lack internal frameworks for independent frequent valuations under regulatory scrutiny. Institutional asset managers also lack the internal plumbing for retail vehicle operations — executing quarterly redemption windows, managing liquid sleeves, and communicating complex performance metrics to non-institutional audiences.",
+    "propositions": [
+      "Data architecture and technology integration — designing systems connecting front-office research to back-office settlement with a single trusted data backbone for public and private asset positions",
+      "Valuation advisory and independent pricing — providing independent, audit-ready valuation marks that satisfy the retail channel's demand for frequent and comparable pricing metrics",
+      "Operating model transformation — custom-fitting front-to-back-office workflows for semi-liquid structures including fee calculations, capital calls, and real-time funding requirements",
+      "Risk, compliance, and governance advisory — adopting prescriptive valuation policies and adapting fee structures to mitigate conflicts of interest following FCA's 2025 assessment of private market valuation practices"
+    ],
+    "segments": [
+      "Technology & Data",
+      "Operations",
+      "Risk & Compliance",
+      "Strategy",
+      "Change Management"
+    ],
+    "feePool": "The consulting fee pool is shifting toward high-value, long-term models rather than one-off strategic advice. Technology implementations command the largest portion, structured as multi-year contracts with system integrators. Many asset managers are opting for managed service agreements covering ongoing fund administration, depositary services, and outsourced data processing. Staff augmentation and independent consultant networks provide agile interim support for rapid transformation initiatives in a tight labour market.",
+    "talent": "Data architects and engineers capable of designing data lakes and complex pipelines to handle unstructured private market assets alongside public equities are in highest demand. Valuation specialists with deep domain knowledge in DCF methodologies, market-informed pricing models, and private asset performance multiples are critical for satisfying audit and regulatory requirements. Regulatory and compliance experts with extensive experience navigating the FCA Consumer Duty, ELTIF 2.0, and local structuring requirements are essential to ensure new retail products meet stringent investor protection standards. The scarcity of professionals combining private market operational expertise with retail distribution knowledge creates a persistent supply gap."
+  }
+}

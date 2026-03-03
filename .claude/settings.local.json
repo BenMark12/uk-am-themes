@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext \"c:/Users/benjamin.palmer/OneDrive - Accenture/Desktop/Alphasense Files/DR-Report-by-Alphasense-03-02-2026-10-35.pdf\" -)",
+      "Bash(pdftotext \"c:/Users/benjamin.palmer/OneDrive - Accenture/Desktop/Alphasense Files/DR-Report-by-Alphasense-03-02-2026-10-35 \\(2\\).pdf\" -)",
+      "Read(//c/Users/benjamin.palmer/OneDrive - Accenture/Desktop/Alphasense Files/**)",
+      "Bash(python -c \"import pdfplumber; pdf = pdfplumber.open\\(r''C:\\\\Users\\\\benjamin.palmer\\\\OneDrive - Accenture\\\\Desktop\\\\Alphasense Files\\\\DR-Report-by-Alphasense-03-02-2026-10-36 \\(1\\).pdf''\\); print\\(pdf.pages[0].extract_text\\(\\)[:3000]\\)\")",
+      "Bash(powershell -Command \"Add-Type -Path ''C:\\\\Windows\\\\Microsoft.NET\\\\Framework\\\\v4.0.30319\\\\System.Drawing.dll'' 2>$null; $null\")",
+      "Bash(node -e \"const fs = require\\(''fs''\\); try { const d = JSON.parse\\(fs.readFileSync\\(''C:/Users/benjamin.palmer/OneDrive - Accenture/Desktop/uk-am-themes/data.json''\\)\\); console.log\\(''Valid JSON. Keys in detailData:'', Object.keys\\(d.detailData\\)\\); } catch\\(e\\) { console.error\\(''JSON ERROR:'', e.message\\); }\")",
+      "Bash(node -e \":*)"
+    ]
+  }
+}

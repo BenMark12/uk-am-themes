@@ -1,0 +1,241 @@
+{
+  "thesis": "Driven by structural shifts toward passive products and lower-margin asset classes, UK asset managers are executing aggressive, permanent cost-out transformations to defend operating margins against persistent revenue compression. Rather than purely shrinking, these programmes create operational leverage and redirect freed capital into private markets, wealth management, and AI. M&G has upgraded its savings ambition to £230m, abrdn targets £150m annualised savings by end-2025, and Schroders targets £150m net annualised savings by 2027.",
+  "lifecycle": {
+    "stage": "Maturing",
+    "agendaTime": "1–3 years (publicly quantified programmes since early 2023)",
+    "catalyst": "Relentless fee compression from active-to-passive migration, compounded by high inflation spiking baseline operating costs and breaking traditional profit models.",
+    "recentChange": "Rapid evolution of GenAI provided viable tools to rethink operating models. Post-Brexit regulatory divergence (SDR, T+1) created heavy new compliance burdens. Political uncertainty (Autumn Budget) suppressed flows, intensifying internal cost levers."
+  },
+  "drivers": [
+    {
+      "name": "Active-to-Passive Fee Compression",
+      "impact": "Passive strategies now 39% of global AUM (+6.1% YoY). European AM operating margins at lowest since 2008. Rathbones yield fell 1.4bps to 51.8bps.",
+      "source": "Rathbones Group, Zeus Capital, Schroders",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Regulatory Cost Burden",
+      "impact": "Consumer Duty, SDR, T+1, Basel 3.1 layering compliance costs. SJP alone spent £119.4m on Consumer Duty implementation.",
+      "source": "FCA, SJP Final Results",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "GenAI & Automation Enablement",
+      "impact": "M&G deploying AI for document extraction (~30% time saving). Schroders UST partnership targeting intelligent automation of middle-office.",
+      "source": "M&G Earnings, Schroders AR",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Scale Economics via M&A",
+      "impact": "Post-merger synergies (Rathbones–IWI £60m, Nuveen–Schroders). Consolidation creates platform for cost extraction.",
+      "source": "Rathbones AR, Schroders Earnings",
+      "trend": "Accelerating"
+    },
+    {
+      "name": "Offshoring & Nearshoring",
+      "impact": "M&G shifting ops to India. abrdn expanding Edinburgh & Mumbai shared services. Labour arbitrage 40–60%.",
+      "source": "M&G, abrdn Annual Reports",
+      "trend": "Stable"
+    }
+  ],
+  "barriers": [
+    {
+      "name": "Execution Risk & Revenue Leakage",
+      "cost": "Schroders lost £6.5bn net outflows in 2024 during restructuring. abrdn outflows persisted through transformation.",
+      "affected": "Asset Managers, Clients",
+      "trend": "Stable"
+    },
+    {
+      "name": "Talent Retention & Front-Office Risk",
+      "cost": "Schroders cut 10% headcount but reinvested £8m in retention. abrdn transformation involves ~500 role reductions.",
+      "affected": "Asset Managers, Consulting Firms (change mgmt)",
+      "trend": "Diminishing"
+    },
+    {
+      "name": "Regulatory & Resilience Obligations",
+      "cost": "UK op resilience policies (Jan 2025) designate critical third parties. T+1 (Oct 2027) unfunded mandate for small/mid AMs.",
+      "affected": "FCA, PRA, HMT, Asset Managers, SIs",
+      "trend": "Growing"
+    }
+  ],
+  "stakeholders": {
+    "assetManagers": "Schroders: 10% headcount cut, exited Munich RE & Australian private credit, swapped SPW for Cazenove. M&G: 20% UK office reduction, 500+ apps decommissioned, offshored to India. abrdn: simplified 250+ processes, 24% investment expense cut vs 2022.",
+    "wealthPlatforms": "Platform admin fees falling from >30bps to ~25bps. DFM MPS now ~30% of advised assets. Quilter & IntegraFin cut fees to 22.5–25bps for scale. Networks consolidating platform relationships.",
+    "insurersPensions": "Phoenix in-housing £20bn of £39bn annuity portfolio, pulling mandates from external managers. Pension schemes adopting 'run-on' models with single-manager partnerships (Stagecoach/abrdn).",
+    "regulators": "FCA classified FNZ as 'co-manufacturer' under Consumer Duty. PRA resilience deadlines require mapping/testing by Mar 2025. BoE launching system-wide scenarios probing private markets.",
+    "techVendors": "Aggressive supplier rationalisation (Schroders -12% YoY). Top-tier vendors embedding as strategic partners (Schroders–UST). FNZ navigating new regulatory status vs proprietary builds.",
+    "consulting": "M&G cut consultancy spend ~£10m. Must pivot from overhead to essential partner — cloud migration, offshore centres, AI implementation. Gain-share and fixed-fee models replacing T&M."
+  },
+  "competitive": {
+    "leaders": [
+      {
+        "name": "Schroders",
+        "edge": "£150m cost-out coupled with portfolio restructuring. Exited sub-scale ops, swapped SPW for Cazenove, Apollo partnership for public-to-private credit."
+      },
+      {
+        "name": "M&G",
+        "edge": "Fastest execution — upgraded to £230m twice. Combined Life+Wealth leadership, India offshoring, 500+ legacy apps removed. Long-term C:I target 66–68%."
+      },
+      {
+        "name": "abrdn",
+        "edge": "24% investment expense cut vs 2022. £137m run-rate by mid-2025. Disposals funding ii platform transition to diversified wealth group."
+      }
+    ],
+    "laggards": [
+      {
+        "name": "Brooks Macdonald",
+        "reason": "Exposed to platform margin squeeze, declining revenue margins alongside net outflows."
+      },
+      {
+        "name": "Liontrust",
+        "reason": "Sustained outflows, no earnings momentum. Pure active model with no wealth/alts diversification."
+      },
+      {
+        "name": "WH Ireland",
+        "reason": "Critical scale failure. Acquired by Canaccord Genuity — illustrative of sub-scale outcome."
+      }
+    ],
+    "whiteSpace": "Middle-office automation (trade matching, reconciliation, NAV) is fragmented — no single vendor dominates. FinOps cloud cost optimisation barely penetrated UK AMs. AI-native operating model design (beyond copilots) is greenfield.",
+    "deals": "Nordic Capital/CVC/ADIA acquire Hargreaves Lansdown ($6bn, May 2024). Nuveen–Schroders JV for public-to-private credit (Feb 2025). Rathbones–IWI integration completing (late 2024). M&G acquiring Liberty Investment Management."
+  },
+  "timeframe": {
+    "nearTerm": "Schroders & M&G deliver 2025 cost-out milestones. abrdn completes ii/Finimize integration. T+1 preparedness audits begin. FCA Consumer Duty pricing reviews intensify.",
+    "mediumTerm": "T+1 settlement (Oct 2027) forces middle-office modernisation. Survivors consolidate sub-scale acquirees. AI shifts from pilot to production — 15-25% ops headcount reduction plausible.",
+    "longTerm": "Bifurcated industry: scaled platforms (>£100bn AUM) with 55–65% C:I vs boutique alpha shops. Mid-market hollowed out. Consulting shifts to managed services & gain-share."
+  },
+  "news": [
+    {
+      "date": "Feb 2026",
+      "headline": "Schroders FY2025: £150m cost-out on track, active UCITS ETF >$1bn in 4 months",
+      "sourceType": "Earnings Call",
+      "significance": "Demonstrates cost programme freeing capital for product innovation."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "M&G upgrades savings target to £230m, C:I target 66–68%",
+      "sourceType": "Earnings Call",
+      "significance": "Largest savings ambition in UK AM; validates aggressive execution model."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "Rathbones reports 1.4bps yield decline to 51.8bps, confirms IWI integration headwinds",
+      "sourceType": "Preliminary Results",
+      "significance": "Fee compression quantified; integration complexity visible."
+    },
+    {
+      "date": "Feb 2026",
+      "headline": "abrdn achieves £137m annualised run-rate savings",
+      "sourceType": "Earnings Call",
+      "significance": "Close to £150m target, but revenue pressure persists."
+    },
+    {
+      "date": "Jan 2026",
+      "headline": "FCA 'Dear CEO' letter on platform resilience and concentration risk",
+      "sourceType": "Regulatory Filing",
+      "significance": "Signals enforcement action if platforms don't address tech dependencies."
+    },
+    {
+      "date": "Oct 2025",
+      "headline": "Close Brothers decommissions 146 legacy apps, 40% servers, 30% tech headcount",
+      "sourceType": "Annual Report",
+      "significance": "Most aggressive public disclosure of tech-led cost savings in UK financial services."
+    },
+    {
+      "date": "Sep 2025",
+      "headline": "M&G retires 500+ legacy applications",
+      "sourceType": "Earnings Call",
+      "significance": "Asset management C:I ratio reduced to 75%."
+    },
+    {
+      "date": "Aug 2025",
+      "headline": "Quilter announces major platform tech modernisation",
+      "sourceType": "Earnings Call",
+      "significance": "Targeting adviser productivity — 75% of adviser time currently spent on admin."
+    },
+    {
+      "date": "May 2024",
+      "headline": "Nordic Capital/CVC/ADIA acquire Hargreaves Lansdown for $6bn",
+      "sourceType": "M&A",
+      "significance": "Largest UK wealth platform deal — PE betting on tech-led cost extraction."
+    }
+  ],
+  "dataPoints": [
+    {
+      "metric": "M&G Cost Savings Target",
+      "value": "£230m",
+      "source": "M&G Earnings Call",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Schroders Cost Savings Target",
+      "value": "£150m net annualised by 2027",
+      "source": "Schroders Earnings",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "abrdn Run-Rate Savings",
+      "value": "£137m",
+      "source": "abrdn Earnings",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Rathbones Revenue Yield",
+      "value": "51.8bps (-1.4bps YoY)",
+      "source": "Rathbones Prelim Results",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "European AM Operating Margins",
+      "value": "Lowest since 2008",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "SJP Consumer Duty Cost",
+      "value": "£119.4m",
+      "source": "SJP Final Results",
+      "date": "Feb 2026"
+    },
+    {
+      "metric": "Phoenix In-Housing",
+      "value": "£20bn of £39bn annuity portfolio",
+      "source": "Phoenix Earnings",
+      "date": "2025"
+    },
+    {
+      "metric": "Close Brothers Legacy App Retirement",
+      "value": "146 apps, 40% servers",
+      "source": "Close Brothers AR",
+      "date": "Oct 2025"
+    },
+    {
+      "metric": "Passive Share of Global AUM",
+      "value": "39% (+6.1% YoY)",
+      "source": "Industry Data",
+      "date": "2025"
+    },
+    {
+      "metric": "DFM MPS Market Size (UK)",
+      "value": "£230bn",
+      "source": "Zeus Capital",
+      "date": "Feb 2026"
+    }
+  ],
+  "consulting": {
+    "gaps": "Limited internal capability for AI-native operating model design. Lack of FinOps expertise to control cloud cost post-migration. Change management for workforce transitions (offshoring, headcount reduction). Cross-border regulatory compliance (SDR vs SFDR, T+1).",
+    "propositions": [
+      "Target Operating Model Redesign",
+      "AI & Automation Implementation",
+      "Post-Merger Integration (PMI)",
+      "FinOps & Cloud Cost Optimisation"
+    ],
+    "segments": [
+      "Strategy",
+      "Technology",
+      "Operations",
+      "Change Management"
+    ],
+    "feePool": "Shifting from T&M to gain-share and fixed-fee. M&G cut consultancy spend ~£10m — firms must prove ROI. Multi-year managed services post-migration emerging as key revenue stream.",
+    "talent": "Cloud architects, AI/ML engineers, FinOps specialists. Change management leads with financial services domain. Regulatory specialists bridging UK/EU divergence. Data engineers for unified semantic layers."
+  }
+}
